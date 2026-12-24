@@ -1,0 +1,40 @@
+{
+  "purpose": "CPU interoperability preflight on one original QA episode, no task accuracy or latency measurement.",
+  "fuser_revision": "f01fc3258b305e280e04c7238f4f2cf31b7dc70d",
+  "projector_sha256": "b3ffcb1bcafd9595b3cd42c01e50fc1f812a04aa54e7804b7fb2dbe67ef36462",
+  "sender_model": "Qwen2.5-0.5B-Instruct",
+  "receiver_model": "Qwen3-0.6B",
+  "source_K_shape": [
+    1,
+    2,
+    78,
+    64
+  ],
+  "target_K_shape": [
+    1,
+    8,
+    124,
+    128
+  ],
+  "shared_position_fuser_output_shapes": [
+    [
+      1,
+      8,
+      1,
+      128
+    ],
+    [
+      1,
+      8,
+      1,
+      128
+    ]
+  ],
+  "max_absolute_KV_change": [
+    0.0,
+    1.2085542678833008
+  ],
+  "unaligned_private_view_result": "shape '[1, 78, 1024]' is invalid for input of size 126976",
+  "full_sender_cache_bytes_at_BF16_before_metadata": 958464,
+  "limitations": "An operational private-view baseline must define an aligned span or a different explicit transport contract. The official demo uses aligned/shared prompt tokens. The one-position operation is not end-to-end C2C, and the dense byte count is specific to sending this entire uncompressed source cache."
+}

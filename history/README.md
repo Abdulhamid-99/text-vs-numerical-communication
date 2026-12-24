@@ -8,6 +8,7 @@ The project began as a pilot comparing text and numerical messages between langu
 | 12 September 2026 | Two commits added the numerical relay, packet formats, tests and byte-preserving checkout settings. The state-transfer protocol records its freeze at 20:43 UTC that day. | [Two relay commits](https://github.com/Abdulhamid-99/text-vs-numerical-communication/commits/archive/relay-development) and [frozen protocol](../state_transfer/frozen/plan/protocol.json) |
 | 13 to 15 October 2026 | The ArguAna protocol and development selection were recorded on 13 October. Held-out evaluation and the two transfer audits completed on 15 October. These dates come from the experiment records in the supplement. | [Supplement S3](../evidence/Supplement_S3.zip), specifically `arguana/selection_lock.json`, `arguana/test_execution_completed.json` and `audits/transfer_audit/` |
 | 23 November 2026 | The reproducibility repository was prepared and tested. The archived development branches were connected to its history on the same date. | [Verification and run instructions](../README.md) |
+| 24 December 2026 | Version 2 adds the follow-up experiments and sensitivity analyses while keeping the original release and protocol intact. | [S4 and S5](../additional/README.md) and [v2 release](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/v2) |
 
 ## How the history was imported
 

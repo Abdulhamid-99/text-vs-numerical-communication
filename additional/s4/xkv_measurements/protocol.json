@@ -1,0 +1,15 @@
+{
+  "design": "Post-review descriptive single-turn zero-shot transfer panel, method chosen before inspecting any task output.",
+  "families": "All 64 paired original and alternate QA families from the frozen study, no navigation or new independent families.",
+  "model": "Qwen/Qwen3-0.6B",
+  "model_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "model_weights_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+  "kvloom_git": "146ae229d3a1d5f0c2aa972aeb3096cb409b9b09",
+  "translator_repo": "batuhanzorbey/kvloom-xkv-translators",
+  "translator_revision": "259e1a4e9502113978c9b4af516f49451c1b8e6c",
+  "translator": "translators/qwen3-0.6b__qwen3-0.6b__hotpotqa-bridge.pt",
+  "translator_selection": "HotpotQA-bridge chosen by its public two-document QA objective before evaluating outcomes. No task adaptation, selection among translators, or primary-study inference.",
+  "execution": "CPU-only; up to four Torch threads. One frozen base checkpoint is used for both roles with fresh per-call caches. No chat thinking, greedy decode, 96 continuation tokens for the text sender and 32 for the receiver. Original author-issued public prompts, plus a separately marked field for an optional incoming textual message. The question and registry never go to the sender. Only the offline scorer sees the full episodes.",
+  "message": "Learned prefill-based sharer pooling on the sender; both float32 K/V outputs cross the boundary, with safetensors header and eight-byte wrapper. Receiver reconstructs them, pools its separate local cache and executes the published remaining layers. Validate exact numerical identity against intact trained translator outputs. UTF-8 text also uses the eight-byte wrapper. No-message condition is zero bytes. This particular deployment is not an optimized minimum-size implementation.",
+  "conditions": "Primary descriptive comparison is generated text and third-party trained XKV without a packet cap. Each channel sends both original and alternate source inputs into identical receiver views. Score each against its own target; report original success and jointly following both worlds. No-message and canonical directory text (original world) are diagnostics. Compare measured packets against the pre-existing Qwen QA Low cap of 108714 bits descriptively. Qualify the different backbone and training task. Technical failures invalidate the panel rather than scoring as zero."
+}

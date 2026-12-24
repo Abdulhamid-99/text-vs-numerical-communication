@@ -1,0 +1,87 @@
+{
+  "status": "verified",
+  "binding": "be2ef305090bd543620d32854a7b0780ead0978404ec089759f1d9df5d51b83a",
+  "source_families": 64,
+  "distinct_packets": 320,
+  "numerical_packet_bytes": 688288,
+  "original_text_bytes_distribution": {
+    "17": 44,
+    "53": 11,
+    "65": 5,
+    "77": 4
+  },
+  "aggregate_counts": {
+    "oracle_original": 5,
+    "text_original": 6,
+    "numerical_original": 5,
+    "no_message_original": 0,
+    "text_alternate": 9,
+    "numerical_alternate": 7,
+    "no_message_alternate": 0,
+    "text_joint": 4,
+    "numerical_joint": 0,
+    "no_message_joint": 0
+  },
+  "checks": {
+    "wire_receipts": 320,
+    "generations_checked": 448
+  },
+  "output_diagnostics": {
+    "no_message": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 64,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "canonical_text": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 2,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "sender_original": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 0,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "text_original": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 35,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "numerical_original": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 0,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "sender_alternate": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 0,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "text_alternate": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 35,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    },
+    "numerical_alternate": {
+      "count": 64,
+      "empty_string": 0,
+      "abstained_unknown": 0,
+      "limit_reached": 0,
+      "zero_returned_token_ids": 0
+    }
+  }
+}

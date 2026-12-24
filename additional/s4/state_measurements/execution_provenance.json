@@ -1,0 +1,74 @@
+{
+  "docker_image_id": "sha256:10f23619ca7bb37fa211ce4502fa38a39207481729c9420c858bc4fd3161368d",
+  "models": {
+    "llama": {
+      "checkpoint": "meta-llama/Llama-3.1-8B-Instruct",
+      "completed_new_receivers": 200,
+      "dependency_versions": {
+        "bitsandbytes": "0.49.2",
+        "torch": "2.11.0",
+        "transformers": "4.57.6"
+      },
+      "exact_control_reruns": [
+        {
+          "family_id": "heldout_navigation_00000",
+          "output_tokens": 35,
+          "result_sha256": "26f30b33f828a88b2bb0023468322f64a105fcf0bd0fbb906829799558dbdc24"
+        },
+        {
+          "family_id": "heldout_qa_00000",
+          "output_tokens": 10,
+          "result_sha256": "52737ae4a5a187d2ad825e2ee137f189c26718242aa8bf01a0b391156740d9c4"
+        }
+      ],
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 192,
+        "temperature": 0.0,
+        "top_p": 1.0
+      },
+      "input_sha256": "ca89cea305007b01155a7b8aaecf141cdcb30bb7b07cbbabfcfa5fd0da3143dd",
+      "parameter_devices": [
+        "cuda:0"
+      ],
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "weight_quantization": "int8"
+    },
+    "qwen": {
+      "checkpoint": "Qwen/Qwen2.5-7B-Instruct",
+      "completed_new_receivers": 128,
+      "dependency_versions": {
+        "bitsandbytes": "0.49.2",
+        "torch": "2.11.0",
+        "transformers": "4.57.6"
+      },
+      "exact_control_reruns": [
+        {
+          "family_id": "heldout_navigation_00000",
+          "output_tokens": 25,
+          "result_sha256": "1db36b6680bcce68392b122089d17a8fdfe4ccdd4e76b19377f4b2c187257a41"
+        },
+        {
+          "family_id": "heldout_qa_00000",
+          "output_tokens": 10,
+          "result_sha256": "0560e1a5353b129a1b4d820a9efdd9df68fffd1b399422c3e278a4c9a7ec2c2e"
+        }
+      ],
+      "generation": {
+        "do_sample": false,
+        "max_new_tokens": 192,
+        "temperature": 0.0,
+        "top_p": 1.0
+      },
+      "input_sha256": "b1e801f947fd3c340b089ccefa0f1196061c797ed959ca525fa31e5050f54740",
+      "parameter_devices": [
+        "cuda:0"
+      ],
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "weight_quantization": "int8"
+    }
+  },
+  "plan_sha256": "c130f965ebe9a14f95071200657df3789560a4c37120d6ea73c19ae806fd12bb",
+  "scorer_sha256": "c8cca427d9c6616006ab9b081442e41da6c3eeac987e442c9d402c3a011ce3c6",
+  "worker_sha256": "879d49187348aa5055788647a2af8eaabd051f9e9b70c3a73dc1da8343072e33"
+}

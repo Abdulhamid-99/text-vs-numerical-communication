@@ -3,6 +3,8 @@
 !verify.py
 !evidence/
 !evidence/**
+!additional/
+!additional/**
 !state_transfer/
 !state_transfer/state_study.py
 !state_transfer/runtime/

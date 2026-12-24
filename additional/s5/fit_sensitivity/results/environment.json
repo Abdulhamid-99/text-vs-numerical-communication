@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cu128",
+  "device": "cpu",
+  "torch_threads": 2,
+  "random_seed": null,
+  "solver": "torch.linalg.svd(float64,full_matrices=False)"
+}

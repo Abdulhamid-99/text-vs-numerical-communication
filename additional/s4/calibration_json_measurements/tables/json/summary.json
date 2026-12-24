@@ -1,0 +1,182 @@
+{
+  "families": 64,
+  "baseline_only": false,
+  "counts": {
+    "text": {
+      "format": {
+        "free": 9,
+        "constrained": 64,
+        "gained": 55,
+        "lost": 0
+      },
+      "route": {
+        "free": 61,
+        "constrained": 63,
+        "gained": 2,
+        "lost": 0
+      },
+      "strict": {
+        "free": 9,
+        "constrained": 63,
+        "gained": 54,
+        "lost": 0
+      },
+      "exact_map": {
+        "free": 60,
+        "constrained": 62,
+        "gained": 2,
+        "lost": 0
+      },
+      "abstains": {
+        "free": 0,
+        "constrained": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "raw": {
+      "format": {
+        "free": 16,
+        "constrained": 63,
+        "gained": 47,
+        "lost": 0
+      },
+      "route": {
+        "free": 62,
+        "constrained": 63,
+        "gained": 2,
+        "lost": 1
+      },
+      "strict": {
+        "free": 16,
+        "constrained": 63,
+        "gained": 47,
+        "lost": 0
+      },
+      "exact_map": {
+        "free": 59,
+        "constrained": 59,
+        "gained": 1,
+        "lost": 1
+      },
+      "abstains": {
+        "free": 0,
+        "constrained": 1,
+        "gained": 1,
+        "lost": 0
+      }
+    },
+    "pca": {
+      "format": {
+        "free": 10,
+        "constrained": 64,
+        "gained": 54,
+        "lost": 0
+      },
+      "route": {
+        "free": 62,
+        "constrained": 64,
+        "gained": 2,
+        "lost": 0
+      },
+      "strict": {
+        "free": 10,
+        "constrained": 64,
+        "gained": 54,
+        "lost": 0
+      },
+      "exact_map": {
+        "free": 59,
+        "constrained": 60,
+        "gained": 2,
+        "lost": 1
+      },
+      "abstains": {
+        "free": 0,
+        "constrained": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    }
+  },
+  "unconstrained_reexecution_output_id_matches": {
+    "text": {
+      "heldout_navigation_00000": true,
+      "heldout_navigation_00016": true,
+      "heldout_navigation_00032": true,
+      "heldout_navigation_00048": true
+    },
+    "raw": {
+      "heldout_navigation_00000": true,
+      "heldout_navigation_00016": true,
+      "heldout_navigation_00032": true,
+      "heldout_navigation_00048": true
+    },
+    "pca": {
+      "heldout_navigation_00000": true,
+      "heldout_navigation_00016": true,
+      "heldout_navigation_00032": true,
+      "heldout_navigation_00048": true
+    }
+  },
+  "contrast_changes": {
+    "raw": {
+      "route": {
+        "free_minus_text": 0.015625,
+        "constrained_minus_text": 0.0,
+        "paired_change": -0.015625,
+        "descriptive_95ci": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "strict": {
+        "free_minus_text": 0.109375,
+        "constrained_minus_text": 0.0,
+        "paired_change": -0.109375,
+        "descriptive_95ci": [
+          -0.25,
+          0.03125
+        ]
+      },
+      "exact_map": {
+        "free_minus_text": -0.015625,
+        "constrained_minus_text": -0.046875,
+        "paired_change": -0.03125,
+        "descriptive_95ci": [
+          -0.078125,
+          0.0
+        ]
+      }
+    },
+    "pca": {
+      "route": {
+        "free_minus_text": 0.015625,
+        "constrained_minus_text": 0.015625,
+        "paired_change": 0.0,
+        "descriptive_95ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "free_minus_text": 0.015625,
+        "constrained_minus_text": 0.015625,
+        "paired_change": 0.0,
+        "descriptive_95ci": [
+          -0.125,
+          0.125
+        ]
+      },
+      "exact_map": {
+        "free_minus_text": -0.015625,
+        "constrained_minus_text": -0.03125,
+        "paired_change": -0.015625,
+        "descriptive_95ci": [
+          -0.046875,
+          0.0
+        ]
+      }
+    }
+  }
+}

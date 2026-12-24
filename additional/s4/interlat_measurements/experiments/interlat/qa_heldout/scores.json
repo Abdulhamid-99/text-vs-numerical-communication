@@ -1,0 +1,3842 @@
+[
+  {
+    "family": "heldout_qa_00000",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 61,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 62736,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00000",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 69,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 69904,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00001",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 63,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00001",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 63,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 69904,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00002",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 54,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00002",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 54,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00003",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00003",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00004",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 64528,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00004",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 66320,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00005",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00005",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00006",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 51984,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00006",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 39440,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00007",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 44816,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00007",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 35856,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00008",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00008",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 48400,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00009",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00009",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00010",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 44816,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00010",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 44816,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00011",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 77072,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00011",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 77072,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00012",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 55568,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00012",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 41,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 55568,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00013",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 48,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 51984,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00013",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 48,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 51984,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00014",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 75280,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00014",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 75280,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00015",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 12560,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00015",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 40,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 51984,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00016",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00016",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00017",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": false,
+    "text": {
+      "bytes": 140,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 114704,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00017",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 64528,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00018",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 48400,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00018",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00019",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00019",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00020",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 75280,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00020",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 75280,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00021",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 71,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 64528,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00021",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 71,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 64528,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00022",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 62736,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00022",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 60944,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00023",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 77072,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00023",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 73488,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00024",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 39440,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00024",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 39440,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00025",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 53776,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00025",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 62736,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00026",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00026",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00027",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00027",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00028",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00028",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00029",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 10768,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00029",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 10768,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00030",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 51,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00030",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 51,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00031",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00031",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 59152,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00032",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 14352,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00032",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 77072,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00033",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 132,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 111120,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00033",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": false,
+    "text": {
+      "bytes": 141,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 114704,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00034",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 14352,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00034",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 14352,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00035",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 89,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 111120,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00035",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 89,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 111120,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00036",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 35856,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00036",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 26896,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00037",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 24,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 26896,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00037",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 53776,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00038",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 63,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 75280,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00038",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 73,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 80656,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00039",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00039",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 37648,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00040",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 12560,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00040",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 14352,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00041",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 69904,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00041",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 14352,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00042",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 103,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 82448,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00042",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 103,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 82448,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00043",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 77072,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00043",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 37648,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00044",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "abstained",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 66320,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00044",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 66320,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00045",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 35856,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00045",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 120,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 62736,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00046",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 60944,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00046",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 35856,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00047",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 85,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 102160,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00047",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 79,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 80656,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00048",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 39440,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00048",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 38,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 37648,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00049",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 37,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 43024,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00049",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 35856,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00050",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": false,
+    "text": {
+      "bytes": 138,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 114704,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00050",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 53,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 46608,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00051",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 48400,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00051",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 38,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00052",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 133,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 111120,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00052",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 129,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 111120,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00053",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 57360,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00053",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 9,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 12560,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00054",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 107,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 87824,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00054",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 119,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 105744,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00055",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 89,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 73488,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00055",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 53776,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00056",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 69,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00056",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 69,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 71696,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00057",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 7,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 10768,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00057",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 19,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 23312,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00058",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 43,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    },
+    "latent": {
+      "bytes": 39440,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00058",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 62736,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00059",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 73488,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00059",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 59,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 73488,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": true
+    },
+    "empty": {
+      "bytes": 0,
+      "high": true,
+      "strict": false,
+      "status": "success",
+      "admitted_low": true,
+      "low": true
+    }
+  },
+  {
+    "family": "heldout_qa_00060",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 18,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 23312,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00060",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 55,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 55568,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00061",
+    "variant": "original",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 55568,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00061",
+    "variant": "alternate",
+    "source_exact": true,
+    "sender_eos": true,
+    "text": {
+      "bytes": 49,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 55568,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00062",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 37648,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00062",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 24,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 30480,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "ambiguous_answer",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00063",
+    "variant": "original",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 39,
+      "high": false,
+      "strict": false,
+      "status": "wrong_answer",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 50192,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  },
+  {
+    "family": "heldout_qa_00063",
+    "variant": "alternate",
+    "source_exact": false,
+    "sender_eos": true,
+    "text": {
+      "bytes": 29,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    },
+    "latent": {
+      "bytes": 37648,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": false,
+      "low": false
+    },
+    "empty": {
+      "bytes": 0,
+      "high": false,
+      "strict": false,
+      "status": "no_candidate",
+      "admitted_low": true,
+      "low": false
+    }
+  }
+]

@@ -1,2 +1,8 @@
 # Study commitments refer to exact bytes across Windows and Linux checkouts.
 * -text
+
+# The submitted tables use both CRLF and LF. Keep the original bytes and
+# check trailing spaces before either line ending.
+additional/s4/** whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+additional/s5/** whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+history/README.md whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab

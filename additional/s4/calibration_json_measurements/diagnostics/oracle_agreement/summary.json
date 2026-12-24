@@ -1,0 +1,22 @@
+{
+  "qwen": {
+    "private_multidocument_qa_v1": {
+      "n": 64,
+      "byte_identical_source_arrays": 64
+    },
+    "private_planned_navigation_v1": {
+      "n": 64,
+      "byte_identical_source_arrays": 62
+    }
+  },
+  "llama": {
+    "private_multidocument_qa_v1": {
+      "n": 64,
+      "byte_identical_source_arrays": 64
+    },
+    "private_planned_navigation_v1": {
+      "n": 64,
+      "byte_identical_source_arrays": 50
+    }
+  }
+}

@@ -1,0 +1,450 @@
+[
+  {
+    "family": "heldout_qa_00000",
+    "oracle_exact": true,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00001",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00002",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00003",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00004",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00005",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00006",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00007",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00008",
+    "oracle_exact": true,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00009",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00010",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00011",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00012",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00013",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00014",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00015",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00016",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00017",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00018",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00019",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00020",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00021",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00022",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00023",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00024",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00025",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00026",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00027",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00028",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00029",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00030",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00031",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00032",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00033",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00034",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00035",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00036",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00037",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00038",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00039",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00040",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00041",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00042",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00043",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00044",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00045",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00046",
+    "oracle_exact": true,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00047",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00048",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00049",
+    "oracle_exact": true,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00050",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00051",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00052",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00053",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00054",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00055",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00056",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00057",
+    "oracle_exact": true,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00058",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00059",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00060",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00061",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 49,
+    "source_copy_exact": true
+  },
+  {
+    "family": "heldout_qa_00062",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 59,
+    "source_copy_exact": false
+  },
+  {
+    "family": "heldout_qa_00063",
+    "oracle_exact": false,
+    "strict": false,
+    "bytes": 39,
+    "source_copy_exact": false
+  }
+]

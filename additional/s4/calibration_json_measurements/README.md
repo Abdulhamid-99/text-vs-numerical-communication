@@ -1,0 +1,17 @@
+# Generated calibration and constrained navigation decoding
+
+These reviewer-requested analyses reuse the same held-out families and preserve the primary study. All lower-level measurements used for the tables are in this archive. Install NumPy and run `python recompute_tables.py` in the extracted directory. The program checks every listed SHA-256 digest, rebuilds the two analysis tables and verifies the published summary values and intervals. No model weights or software service is needed for table reconstruction.
+
+## Calibration
+
+Each of 32 independent calibration families supplies two sender worlds for each task and model. The generated calibration arm uses the frozen sender, tokenizer, capture layer and PCA rank 512. The two PCA bases are evaluated on the same 64 held-out generated-original message spans. Table rows identify the family, number of positions, coefficient precision and complete packet size. `*_projection` and `*_quantized` are sums of squared errors, before and after wire quantization. `common_den` is the sum of squared distances from the original canonical calibration mean and is shared across arms. Each fit also records its own normalization in `*_den`. Pool sums before division. A negative generated-minus-canonical difference favors generated calibration on that measurement. The interval resamples intact paired families 20,000 times with fixed seed 4756211. These comparisons concern state fidelity. The receiver was not re-evaluated under these fitted bases.
+
+The ancillary files quantify exact agreement of generated versus oracle captures for the same original world and calibration-token coverage. Seen/unseen refers to token IDs in calibration message positions. Error summaries pool squared errors and denominators. These associations do not isolate a causal effect.
+
+## Constrained navigation decoding
+
+Every row describes one actual Qwen receiver response to a complete, original generated message at High with zero loss. Both decoding modes use the same ordered list of 64 families in each channel. The grammar admits arbitrary wall/open cell content in the public grid dimensions and retains the explicit UNKNOWN abstention. It allows bounded whitespace outside JSON strings and excludes Markdown wrappers. The public planner computes a route from B's predicted map. The evaluator checks the route in the true environment separately. Report route correctness, sole-unfenced JSON format compliance, their conjunction as strict pipeline success, exact map match and abstention. Four unconstrained anchors per channel were also rerun on the constrained decoder's runtime to verify historical output-token identity.
+
+The free/constrained binary outcomes support channel-specific discordance counts, numerical-versus-text effects, and the change in that paired contrast after constrained decoding. Confidence intervals are descriptive family bootstraps. The archived original and new model outputs are scored only after inference. Each observed zero is a scored model outcome.
+
+The protocol contains the analysis specification. `provenance.json` identifies the frozen plan, model revisions, data and code digests and executed stage sizes. The scripts in `methods/` document the GPU interventions and raw-record analysis for environments with the original state-transfer release and checkpoints. This compact measurement archive excludes model weights and token/activation dumps.

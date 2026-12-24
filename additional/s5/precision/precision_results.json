@@ -1,0 +1,1014 @@
+{
+  "input_state_measurements_sha256": "84e862f760c5cb0421cb4a4d981525767157df41fa06e3e670df1684ce7ae1a4",
+  "family_table_sha256": {
+    "qwen/paired_families.csv": "8875c2cfcd01b599407c883f018321f3a174176d37ea9b888c31c5f82bea1778",
+    "llama/paired_families.csv": "49f05849549f38cb5a9c0260c55df92ff437f7b8bd3a68a467bf4c41ca391ea3"
+  },
+  "comparison": "All paired outcome contrasts are int4 minus int8. Cap units are bits.",
+  "original_budgets": [
+    {
+      "model": "qwen",
+      "task": "QA",
+      "regime": "High",
+      "cap_bits": null,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 53,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 53,
+          "mean_offered_bytes": 8416.5
+        },
+        "int8": {
+          "admitted": 64,
+          "success_when_admitted": 53,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 53,
+          "mean_offered_bytes": 16640.5
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 51,
+        "int4_only": 2,
+        "int8_only": 2,
+        "neither_success": 9
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 64,
+          "both_success": 51,
+          "int4_only": 2,
+          "int8_only": 2,
+          "neither_success": 9
+        },
+        "only_int4_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 0.0,
+      "s4_pointwise_95_interval_pp": [
+        -11.836053879328052,
+        11.836053879328052
+      ]
+    },
+    {
+      "model": "qwen",
+      "task": "QA",
+      "regime": "Low",
+      "cap_bits": 108714,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 53,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 53,
+          "mean_offered_bytes": 8416.5
+        },
+        "int8": {
+          "admitted": 15,
+          "success_when_admitted": 14,
+          "blocked": 49,
+          "success_via_no_message": 0,
+          "total_success": 14,
+          "mean_offered_bytes": 16640.5
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 14,
+        "int4_only": 39,
+        "int8_only": 0,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 15,
+          "both_success": 14,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 49,
+          "both_success": 0,
+          "int4_only": 39,
+          "int8_only": 0,
+          "neither_success": 10
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 60.9375,
+      "s4_pointwise_95_interval_pp": [
+        39.563779364065745,
+        74.37987761410857
+      ]
+    },
+    {
+      "model": "llama",
+      "task": "QA",
+      "regime": "High",
+      "cap_bits": null,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 51,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 51,
+          "mean_offered_bytes": 8371.8125
+        },
+        "int8": {
+          "admitted": 64,
+          "success_when_admitted": 51,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 51,
+          "mean_offered_bytes": 16551.8125
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 48,
+        "int4_only": 3,
+        "int8_only": 3,
+        "neither_success": 10
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 64,
+          "both_success": 48,
+          "int4_only": 3,
+          "int8_only": 3,
+          "neither_success": 10
+        },
+        "only_int4_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 0.0,
+      "s4_pointwise_95_interval_pp": [
+        -13.685845104141153,
+        13.685845104141153
+      ]
+    },
+    {
+      "model": "llama",
+      "task": "QA",
+      "regime": "Low",
+      "cap_bits": 124202,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 51,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 51,
+          "mean_offered_bytes": 8371.8125
+        },
+        "int8": {
+          "admitted": 25,
+          "success_when_admitted": 19,
+          "blocked": 39,
+          "success_via_no_message": 1,
+          "total_success": 20,
+          "mean_offered_bytes": 16551.8125
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 18,
+        "int4_only": 33,
+        "int8_only": 2,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 25,
+          "both_success": 17,
+          "int4_only": 1,
+          "int8_only": 2,
+          "neither_success": 5
+        },
+        "only_int4_admitted": {
+          "n": 39,
+          "both_success": 1,
+          "int4_only": 32,
+          "int8_only": 0,
+          "neither_success": 6
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 48.4375,
+      "s4_pointwise_95_interval_pp": [
+        24.953953451531458,
+        65.62197246458074
+      ]
+    },
+    {
+      "model": "qwen",
+      "task": "navigation",
+      "regime": "High",
+      "cap_bits": null,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 62,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 62,
+          "mean_offered_bytes": 4069.625
+        },
+        "int8": {
+          "admitted": 64,
+          "success_when_admitted": 61,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 61,
+          "mean_offered_bytes": 8013.625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 61,
+        "int4_only": 1,
+        "int8_only": 0,
+        "neither_success": 2
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 64,
+          "both_success": 61,
+          "int4_only": 1,
+          "int8_only": 0,
+          "neither_success": 2
+        },
+        "only_int4_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 1.5625,
+      "s4_pointwise_95_interval_pp": [
+        -6.598122286219151,
+        9.561195761895199
+      ]
+    },
+    {
+      "model": "qwen",
+      "task": "navigation",
+      "regime": "Low",
+      "cap_bits": 53936,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 62,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 62,
+          "mean_offered_bytes": 4069.625
+        },
+        "int8": {
+          "admitted": 7,
+          "success_when_admitted": 6,
+          "blocked": 57,
+          "success_via_no_message": 0,
+          "total_success": 6,
+          "mean_offered_bytes": 8013.625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 6,
+        "int4_only": 56,
+        "int8_only": 0,
+        "neither_success": 2
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 7,
+          "both_success": 6,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 57,
+          "both_success": 0,
+          "int4_only": 56,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 87.5,
+      "s4_pointwise_95_interval_pp": [
+        68.63868480801256,
+        95.11511468192184
+      ]
+    },
+    {
+      "model": "llama",
+      "task": "navigation",
+      "regime": "High",
+      "cap_bits": null,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 48,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 48,
+          "mean_offered_bytes": 4163.0625
+        },
+        "int8": {
+          "admitted": 64,
+          "success_when_admitted": 52,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 52,
+          "mean_offered_bytes": 8199.0625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 46,
+        "int4_only": 2,
+        "int8_only": 6,
+        "neither_success": 10
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 64,
+          "both_success": 46,
+          "int4_only": 2,
+          "int8_only": 6,
+          "neither_success": 10
+        },
+        "only_int4_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": -6.25,
+      "s4_pointwise_95_interval_pp": [
+        -20.54678314659085,
+        9.092698219025506
+      ]
+    },
+    {
+      "model": "llama",
+      "task": "navigation",
+      "regime": "Low",
+      "cap_bits": 62642,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 48,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 48,
+          "mean_offered_bytes": 4163.0625
+        },
+        "int8": {
+          "admitted": 31,
+          "success_when_admitted": 29,
+          "blocked": 33,
+          "success_via_no_message": 0,
+          "total_success": 29,
+          "mean_offered_bytes": 8199.0625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 26,
+        "int4_only": 22,
+        "int8_only": 3,
+        "neither_success": 13
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 31,
+          "both_success": 26,
+          "int4_only": 1,
+          "int8_only": 3,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 33,
+          "both_success": 0,
+          "int4_only": 21,
+          "int8_only": 0,
+          "neither_success": 12
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 29.6875,
+      "s4_pointwise_95_interval_pp": [
+        7.125106284730432,
+        48.31914404320461
+      ]
+    }
+  ],
+  "common_task_caps": [
+    {
+      "task": "QA",
+      "model": "qwen",
+      "cap_from_model": "qwen",
+      "text_success": 55,
+      "cap_bits": 108714,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 53,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 53,
+          "mean_offered_bytes": 8416.5
+        },
+        "int8": {
+          "admitted": 15,
+          "success_when_admitted": 14,
+          "blocked": 49,
+          "success_via_no_message": 0,
+          "total_success": 14,
+          "mean_offered_bytes": 16640.5
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 14,
+        "int4_only": 39,
+        "int8_only": 0,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 15,
+          "both_success": 14,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 49,
+          "both_success": 0,
+          "int4_only": 39,
+          "int8_only": 0,
+          "neither_success": 10
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 60.9375
+    },
+    {
+      "task": "QA",
+      "model": "llama",
+      "cap_from_model": "qwen",
+      "text_success": 52,
+      "cap_bits": 108714,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 51,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 51,
+          "mean_offered_bytes": 8371.8125
+        },
+        "int8": {
+          "admitted": 16,
+          "success_when_admitted": 13,
+          "blocked": 48,
+          "success_via_no_message": 2,
+          "total_success": 15,
+          "mean_offered_bytes": 16551.8125
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 13,
+        "int4_only": 38,
+        "int8_only": 2,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 16,
+          "both_success": 11,
+          "int4_only": 0,
+          "int8_only": 2,
+          "neither_success": 3
+        },
+        "only_int4_admitted": {
+          "n": 48,
+          "both_success": 2,
+          "int4_only": 38,
+          "int8_only": 0,
+          "neither_success": 8
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 56.25
+    },
+    {
+      "task": "QA",
+      "model": "qwen",
+      "cap_from_model": "llama",
+      "text_success": 55,
+      "cap_bits": 124202,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 53,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 53,
+          "mean_offered_bytes": 8416.5
+        },
+        "int8": {
+          "admitted": 25,
+          "success_when_admitted": 22,
+          "blocked": 39,
+          "success_via_no_message": 0,
+          "total_success": 22,
+          "mean_offered_bytes": 16640.5
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 22,
+        "int4_only": 31,
+        "int8_only": 0,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 25,
+          "both_success": 22,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 3
+        },
+        "only_int4_admitted": {
+          "n": 39,
+          "both_success": 0,
+          "int4_only": 31,
+          "int8_only": 0,
+          "neither_success": 8
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 48.4375
+    },
+    {
+      "task": "QA",
+      "model": "llama",
+      "cap_from_model": "llama",
+      "text_success": 52,
+      "cap_bits": 124202,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 51,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 51,
+          "mean_offered_bytes": 8371.8125
+        },
+        "int8": {
+          "admitted": 25,
+          "success_when_admitted": 19,
+          "blocked": 39,
+          "success_via_no_message": 1,
+          "total_success": 20,
+          "mean_offered_bytes": 16551.8125
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 18,
+        "int4_only": 33,
+        "int8_only": 2,
+        "neither_success": 11
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 25,
+          "both_success": 17,
+          "int4_only": 1,
+          "int8_only": 2,
+          "neither_success": 5
+        },
+        "only_int4_admitted": {
+          "n": 39,
+          "both_success": 1,
+          "int4_only": 32,
+          "int8_only": 0,
+          "neither_success": 6
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 48.4375
+    },
+    {
+      "task": "navigation",
+      "model": "qwen",
+      "cap_from_model": "qwen",
+      "text_success": 61,
+      "cap_bits": 53936,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 62,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 62,
+          "mean_offered_bytes": 4069.625
+        },
+        "int8": {
+          "admitted": 7,
+          "success_when_admitted": 6,
+          "blocked": 57,
+          "success_via_no_message": 0,
+          "total_success": 6,
+          "mean_offered_bytes": 8013.625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 6,
+        "int4_only": 56,
+        "int8_only": 0,
+        "neither_success": 2
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 7,
+          "both_success": 6,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 57,
+          "both_success": 0,
+          "int4_only": 56,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 87.5
+    },
+    {
+      "task": "navigation",
+      "model": "llama",
+      "cap_from_model": "qwen",
+      "text_success": 50,
+      "cap_bits": 53936,
+      "codecs": {
+        "int4": {
+          "admitted": 63,
+          "success_when_admitted": 48,
+          "blocked": 1,
+          "success_via_no_message": 0,
+          "total_success": 48,
+          "mean_offered_bytes": 4163.0625
+        },
+        "int8": {
+          "admitted": 8,
+          "success_when_admitted": 7,
+          "blocked": 56,
+          "success_via_no_message": 0,
+          "total_success": 7,
+          "mean_offered_bytes": 8199.0625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 7,
+        "int4_only": 41,
+        "int8_only": 0,
+        "neither_success": 16
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 8,
+          "both_success": 7,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 55,
+          "both_success": 0,
+          "int4_only": 41,
+          "int8_only": 0,
+          "neither_success": 14
+        },
+        "neither_admitted": {
+          "n": 1,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        }
+      },
+      "int4_minus_int8_pp": 64.0625
+    },
+    {
+      "task": "navigation",
+      "model": "qwen",
+      "cap_from_model": "llama",
+      "text_success": 61,
+      "cap_bits": 62642,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 62,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 62,
+          "mean_offered_bytes": 4069.625
+        },
+        "int8": {
+          "admitted": 34,
+          "success_when_admitted": 33,
+          "blocked": 30,
+          "success_via_no_message": 0,
+          "total_success": 33,
+          "mean_offered_bytes": 8013.625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 33,
+        "int4_only": 29,
+        "int8_only": 0,
+        "neither_success": 2
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 34,
+          "both_success": 33,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 30,
+          "both_success": 0,
+          "int4_only": 29,
+          "int8_only": 0,
+          "neither_success": 1
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 45.3125
+    },
+    {
+      "task": "navigation",
+      "model": "llama",
+      "cap_from_model": "llama",
+      "text_success": 50,
+      "cap_bits": 62642,
+      "codecs": {
+        "int4": {
+          "admitted": 64,
+          "success_when_admitted": 48,
+          "blocked": 0,
+          "success_via_no_message": 0,
+          "total_success": 48,
+          "mean_offered_bytes": 4163.0625
+        },
+        "int8": {
+          "admitted": 31,
+          "success_when_admitted": 29,
+          "blocked": 33,
+          "success_via_no_message": 0,
+          "total_success": 29,
+          "mean_offered_bytes": 8199.0625
+        }
+      },
+      "paired": {
+        "n": 64,
+        "both_success": 26,
+        "int4_only": 22,
+        "int8_only": 3,
+        "neither_success": 13
+      },
+      "paired_by_admission": {
+        "both_admitted": {
+          "n": 31,
+          "both_success": 26,
+          "int4_only": 1,
+          "int8_only": 3,
+          "neither_success": 1
+        },
+        "only_int4_admitted": {
+          "n": 33,
+          "both_success": 0,
+          "int4_only": 21,
+          "int8_only": 0,
+          "neither_success": 12
+        },
+        "neither_admitted": {
+          "n": 0,
+          "both_success": 0,
+          "int4_only": 0,
+          "int8_only": 0,
+          "neither_success": 0
+        }
+      },
+      "int4_minus_int8_pp": 29.6875
+    }
+  ],
+  "same_family_cross_model_admission": [
+    {
+      "task": "QA",
+      "cap_bits": 108714,
+      "codec": "int4",
+      "n": 64,
+      "both_admitted": 64,
+      "qwen_only": 0,
+      "llama_only": 0,
+      "neither_admitted": 0
+    },
+    {
+      "task": "QA",
+      "cap_bits": 108714,
+      "codec": "int8",
+      "n": 64,
+      "both_admitted": 15,
+      "qwen_only": 0,
+      "llama_only": 1,
+      "neither_admitted": 48
+    },
+    {
+      "task": "QA",
+      "cap_bits": 124202,
+      "codec": "int4",
+      "n": 64,
+      "both_admitted": 64,
+      "qwen_only": 0,
+      "llama_only": 0,
+      "neither_admitted": 0
+    },
+    {
+      "task": "QA",
+      "cap_bits": 124202,
+      "codec": "int8",
+      "n": 64,
+      "both_admitted": 25,
+      "qwen_only": 0,
+      "llama_only": 0,
+      "neither_admitted": 39
+    },
+    {
+      "task": "navigation",
+      "cap_bits": 53936,
+      "codec": "int4",
+      "n": 64,
+      "both_admitted": 63,
+      "qwen_only": 1,
+      "llama_only": 0,
+      "neither_admitted": 0
+    },
+    {
+      "task": "navigation",
+      "cap_bits": 53936,
+      "codec": "int8",
+      "n": 64,
+      "both_admitted": 7,
+      "qwen_only": 0,
+      "llama_only": 1,
+      "neither_admitted": 56
+    },
+    {
+      "task": "navigation",
+      "cap_bits": 62642,
+      "codec": "int4",
+      "n": 64,
+      "both_admitted": 64,
+      "qwen_only": 0,
+      "llama_only": 0,
+      "neither_admitted": 0
+    },
+    {
+      "task": "navigation",
+      "cap_bits": 62642,
+      "codec": "int8",
+      "n": 64,
+      "both_admitted": 31,
+      "qwen_only": 3,
+      "llama_only": 0,
+      "neither_admitted": 30
+    }
+  ]
+}

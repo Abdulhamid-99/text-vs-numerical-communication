@@ -12,6 +12,8 @@ CHECKS = (
     ("ArguAna ranking and byte-count records", "retrieval/replay/check.py"),
     ("ArguAna receiver-side ranking from saved inputs", "replay/verify.py"),
     ("Measured budgets, fitted codec and routing decisions", "retrieval/secondary/verify.py"),
+    ("Additional experiments and sensitivity analyses (S4 and S5)", "additional/verify.py"),
+    ("Integrity checks and navigation grammar tests", "additional/test_replay.py"),
 )
 
 

@@ -1,4 +1,4 @@
-FROM python:3.11-slim-bookworm@sha256:a83ba18aef0f865b1a4a611c2cf460fe446f2795673bbb9fe43be570439e3b39
+FROM python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 
 WORKDIR /study
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
@@ -7,6 +7,7 @@ RUN python -m pip install --no-cache-dir -r requirements-replay.txt
 
 COPY verify.py .
 COPY evidence/ evidence/
+COPY additional/ additional/
 COPY state_transfer/ state_transfer/
 COPY state_replay/ state_replay/
 COPY retrieval/replay/ retrieval/replay/

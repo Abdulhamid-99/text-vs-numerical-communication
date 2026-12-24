@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "42dc547679c822f6e1c3d86e4065324529365e7ea87f956406ae22b0ca1e4537",
+  "script_sha256": "034865df536c81aa624baad189ddfa18fac269b1385c480d67f1db9532d7f506",
+  "seed": 241130,
+  "cluster_bootstrap_replicates": 20000,
+  "input_files": {
+    "arguana/data/queries.jsonl": "f8b7c903f95d9a2d291de3915a8fac25085e9db679f19f59fea4145bfd1df618",
+    "arguana/run_merged_cached_len_v2/data_split.json": "150db41365fc7096f418ff5258956073390bbba4f8091315f13e2811746ff3e8",
+    "arguana/run_merged_cached_len_v2/idf_final.json": "3687aa07d3886a0a62dc241039781bd1527f5620a10a43cc235817196bd31efc",
+    "arguana/run_merged_cached_len_v2/dev_ids.json": "a966de2fb6e236b3586c3e7c3c7621dc413ff34fe5db71e289fc2cd7053b9c2f",
+    "arguana/run_merged_cached_len_v2/test_ids.json": "23baf463e465ba19ae3c43aa3b5fd13a99f32b9aa168a8641949fa16bb8242dc",
+    "code/retrieval/replay/observations.csv": "c99c003ea5a6905404479cd2f4ccf4973ecee70b2204c2ac775a9c66c15af428",
+    "code/retrieval/secondary/routing_inputs.npz": "e99279bac254e4a63f45e574f1671084b2c6ea67de8bbbad71462d3c75a5c553",
+    "code/evidence/Supplement_S3.zip": "0d68def998960697a83cf68fad2f7cd89c7d04618b47a229b3db9bee5bdb1005",
+    "transfers/bright_replication/prepared/evaluator/query_ids.json": "92d68e75c8fc9d7858f8d31e667b7da347427ffa35fccd854b85eecf72861ac7",
+    "transfers/bright_replication/prepared/sender/queries.json": "7e81df3afabcd2acb26992a08a3d45f137cbbe20ae767fe67937c142b5ea5702",
+    "transfers/bright_replication/prepared/evaluator/components.json": "02d256f4209381d20b7fb2ab0a8011da90b8ab77a913e10c5f1587f6ea9db689",
+    "transfers/bright_replication/runs/bright_cached_len_v2/per_query.jsonl": "528962b4a2613ebd7b3c84aa8c5fe212c121cdd18cbb7b5c6a15a388998002ec",
+    "transfers/scifact_replication/prepared/sender/test_queries.jsonl": "0907cc0692666e0c085ce4b3f0e9768f767b6609530e2da32ef79355c01bebb5",
+    "transfers/scifact_replication/prepared/evaluator/test_dependency_groups.json": "8563e6f8c1d0a6cbde091e3f4a455deb3018d6446ca2f9cf90a98cfa736f01b9",
+    "transfers/scifact_replication/runs/scifact_cached_len_v2/per_query.jsonl": "da227cc6d510ef60e4a83e075123debe67e3165da3c27fa01f41369bf9371df3",
+    "code/state_replay/observations.zip": "df91fd2c3b07f24ae446665bcc35f659db9b07ba8736aec3c9b875896ee17d96",
+    "code/evidence/Supplement_S2.zip": "f8acda37f3a17af45bbb1f2cf20e9ab31b57744a963791124002bca1c0424312"
+  },
+  "pca_families": 256,
+  "retrieval_queries": 1392,
+  "development_queries": 412
+}

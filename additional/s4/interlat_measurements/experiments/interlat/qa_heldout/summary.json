@@ -1,0 +1,44 @@
+{
+  "n_families": 64,
+  "counts_original": {
+    "text": {
+      "high": 2,
+      "strict": 0,
+      "admitted_low": 64,
+      "low": 2,
+      "mean_bytes": 52.859375,
+      "paired_follow_both_worlds_high": 0
+    },
+    "latent": {
+      "high": 2,
+      "strict": 0,
+      "admitted_low": 4,
+      "low": 4,
+      "mean_bytes": 58228.0,
+      "paired_follow_both_worlds_high": 0
+    },
+    "empty": {
+      "high": 4,
+      "strict": 0,
+      "admitted_low": 64,
+      "low": 4,
+      "mean_bytes": 0.0,
+      "paired_follow_both_worlds_high": 0
+    }
+  },
+  "paired_original_comparison": "latent minus text, exploratory matched original episodes, two-sided exact McNemar",
+  "source_exact_original": 13,
+  "sender_hit_generation_limit_original": 2,
+  "high": {
+    "latent_only": 1,
+    "text_only": 1,
+    "difference": 0.0,
+    "p": 1.0
+  },
+  "low": {
+    "latent_only": 4,
+    "text_only": 2,
+    "difference": 0.03125,
+    "p": 0.6875
+  }
+}

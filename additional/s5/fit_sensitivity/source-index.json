@@ -1,0 +1,1491 @@
+{
+  "schema": "LlamaQA-fit-inputs-1",
+  "task": "private_multidocument_qa_v1",
+  "width": 4096,
+  "pack_sha256": "edc895ee5f840483d2f3c00fe7f3e67bc2fad07d5feba9f0bf44cabb1d55ec31",
+  "pack_bytes": 19717076,
+  "sources": {
+    "canonical_manifest_sha256": "7a72181584a49ce9978548440873dd30c8710aaa55675177a315fae1643d6bf2",
+    "heldout_manifest_sha256": "0c78f430fc002805ae52f7091427247d1d77bdab04e89a2b9e044597244bb676",
+    "canonical_trace_sha256": "9fdb5028601dac9b5d2fd3f64669b36e16480d02e009dbb252cc889549c3e21c",
+    "sender_encodings_sha256": "56f9362e39403387f3007ae2fb28c5e23398e2be0b801ceaa6060685e91f635e",
+    "frozen_basis_sha256": "5661463793fcae9ef14104c5a2848fbad6833b66a2bebdd2a78c157fc038a54d",
+    "mean_sha256": "ca70335294744c85f05e587092723703bdbc2cbc256955cefece211a10ccc326"
+  },
+  "calibration": [
+    {
+      "family": "calibration_qa_00000",
+      "variant": "alternate",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00000_alternate.npy",
+      "file_sha256": "4f078862563aed770b9d99f08e915ddd8174c3f8fe2641a085041e6487d8fbf6",
+      "digest": "1c0d0a30293ffc6b9a4b917daabdc4e536a0297be1641e1d5965ca8c5e35a479"
+    },
+    {
+      "family": "calibration_qa_00000",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00000_original.npy",
+      "file_sha256": "84b8c5a7e21de514fc628e2381a6ebf77cdd0211f3fc018f6574b401cc50dcf5",
+      "digest": "38e8dec5fe3de4ce5aee780d8005db2845366138d94ba30a85bf45651388026d"
+    },
+    {
+      "family": "calibration_qa_00001",
+      "variant": "alternate",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00001_alternate.npy",
+      "file_sha256": "af161efc5d807eb052ab103f131540e421ce1e02fce5276862477ffb6a4ab3bd",
+      "digest": "90b2f41d1bf6f04149c3a1abd0caec5a673e13e9df8f331e1c3f732ec2b780fc"
+    },
+    {
+      "family": "calibration_qa_00001",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00001_original.npy",
+      "file_sha256": "9bf62a5df3baacd58d7c179f7d3da10a2495428b3e49a387fa67424b5cdbdca5",
+      "digest": "b74bb7143bfe573ec5a10a00002f1f156fddc87c4a7519f60d8ee6e460a84384"
+    },
+    {
+      "family": "calibration_qa_00002",
+      "variant": "alternate",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00002_alternate.npy",
+      "file_sha256": "d5318313588a1e6d0b2249aeeb80d4a4854d2f3f202ea9d8e895c25321f1b8d1",
+      "digest": "53b548b1e7a7426bb11f618d8f69275f7487e4c6838b1eba68e9aefecdeaa7bc"
+    },
+    {
+      "family": "calibration_qa_00002",
+      "variant": "original",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00002_original.npy",
+      "file_sha256": "74092c99f702db0898d6bda18dce15d856483fc7f244ebaadf2e90a7544a0743",
+      "digest": "94cf0283301000e29e5be937c3a29e4e6fa811a50b2721705eb0af841ce11c9c"
+    },
+    {
+      "family": "calibration_qa_00003",
+      "variant": "alternate",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00003_alternate.npy",
+      "file_sha256": "6f616577a0e406ccc0c5b519062d3ca12284692facab2f43fd6cae643198d395",
+      "digest": "5b79c911b0196a7d7185788e805a3e00d05c04301eda5ea756f7d4ec5e60867a"
+    },
+    {
+      "family": "calibration_qa_00003",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00003_original.npy",
+      "file_sha256": "3e848eb540ccdea3443467875e9f4fa11b84e6d2f917101b19b24783c15a3037",
+      "digest": "45134c5052015e0898cf6f9257e2d14f58c491375d7d22dba1f341fb999b0f4c"
+    },
+    {
+      "family": "calibration_qa_00004",
+      "variant": "alternate",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00004_alternate.npy",
+      "file_sha256": "80aa43908b9636a98805f8eb0729c73a3648df661048d06f6103c3e98c1a1672",
+      "digest": "8baa4c6d30ab9e2a409b6ef66eb3f8af1445e46283cef4319688f8be0986ed32"
+    },
+    {
+      "family": "calibration_qa_00004",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00004_original.npy",
+      "file_sha256": "bec35de58c038da95167a54250cef59b0e8bfc15f204e6613c259e1caddfef21",
+      "digest": "6ea42d8a11ea719bd1a44b2dd297b519c5c3cec182bc04028c628fa7ecb3f228"
+    },
+    {
+      "family": "calibration_qa_00005",
+      "variant": "alternate",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00005_alternate.npy",
+      "file_sha256": "7f3b2b5941ecbbb526b0f80efa3e0c508712886b1dded65d015db2d184103f55",
+      "digest": "dcd5c8f23df3e5947c9496181c4ebc0237b22f356b85df9edf621ac2fb9c8a47"
+    },
+    {
+      "family": "calibration_qa_00005",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00005_original.npy",
+      "file_sha256": "bd6657a646de549d76755649c27e120a9df75523c592f7f145374113d6827029",
+      "digest": "e414c18e3359526d352d07b543da26423867d49dd89aa35a33b2e84d46ec1f02"
+    },
+    {
+      "family": "calibration_qa_00006",
+      "variant": "alternate",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00006_alternate.npy",
+      "file_sha256": "fee8bb3b182ea3f1fb4750e258e0f3c242ad8b0ea874f2c3753f399cddc71558",
+      "digest": "8ce00360e626008a65bbd96ec8c8855bc73160f1539d607c08ebe71a6253b880"
+    },
+    {
+      "family": "calibration_qa_00006",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00006_original.npy",
+      "file_sha256": "a533d634c113bd2edaa933221d7bb8ace8cb26fb62a13a98ff6441b0646f28b2",
+      "digest": "9dfa35375d388fa00eea5071460c35b06696a41a16b489ab533e96728f0fe9ab"
+    },
+    {
+      "family": "calibration_qa_00007",
+      "variant": "alternate",
+      "shape": [
+        30,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00007_alternate.npy",
+      "file_sha256": "d1af0304198466cacb54ebef234e79c64f02af412007169d173d0bad4f4fe92a",
+      "digest": "74daf158c7d4e7c5ac51f0c859df3426f1cdcee5f2778e3225ea5f38c34d013b"
+    },
+    {
+      "family": "calibration_qa_00007",
+      "variant": "original",
+      "shape": [
+        30,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00007_original.npy",
+      "file_sha256": "bc7c3922dd6a0c5c693b8734dfc5b6c3160a39f7e08431d831afccbd9224c4d2",
+      "digest": "f246946b56698e7491963b047e4fe4d7616773bbaa26440e7aac9817680019cc"
+    },
+    {
+      "family": "calibration_qa_00008",
+      "variant": "alternate",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00008_alternate.npy",
+      "file_sha256": "fc443234a756eb044f5ec416be52dd97238f04ea83f14176606ff29a523967d0",
+      "digest": "0799b5b840069f815b156776cdf934f9f1f83ba2eaf43e6b6acd7110807803f7"
+    },
+    {
+      "family": "calibration_qa_00008",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00008_original.npy",
+      "file_sha256": "312965cfc17109d493b1af2a7cc7c4ab96cb31daed9bf6b212d7dd90577ded82",
+      "digest": "1874c9c0d948fd0be0f18415e0d5c4935f6ddcfdeff171b48d4f4d961b5d7ea1"
+    },
+    {
+      "family": "calibration_qa_00009",
+      "variant": "alternate",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00009_alternate.npy",
+      "file_sha256": "b537ece945612322cc2458b5c427175ee6f8ac75c57c58a57c8a1edfec2b61cf",
+      "digest": "00670f26d6deadde775e1f03b77e3dc92835299c7ef58de03db3380b2b3abfc6"
+    },
+    {
+      "family": "calibration_qa_00009",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00009_original.npy",
+      "file_sha256": "a3db81a0f22c941de89d2df54442d72d363e627dc4319a3f839ddf35383e0cde",
+      "digest": "1808adb5bc5c7b6714a36a8c1508eb7142c4bc01d75b3f01692bd999f46aa861"
+    },
+    {
+      "family": "calibration_qa_00010",
+      "variant": "alternate",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00010_alternate.npy",
+      "file_sha256": "4f0bf0d4e6118c8d22b726e373df6ecdb86fbddff02687c8c7e11698dbac7260",
+      "digest": "74cad2383e7f599a99a93f8871289271e699e27bc0d5a37720a4c0f7e83b7c38"
+    },
+    {
+      "family": "calibration_qa_00010",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00010_original.npy",
+      "file_sha256": "8a94fa157bbd852fee717543dc6a35250564df244d96d1bb961a4b41bb7bad41",
+      "digest": "b61c902053621ce3a8e09832bd3f92ced69d715bf69d5b05a590c925537a3d52"
+    },
+    {
+      "family": "calibration_qa_00011",
+      "variant": "alternate",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00011_alternate.npy",
+      "file_sha256": "3ffd4cf4af269a8313ef0271d594817aefb5d31523ad5e5e7d1192b29c8b0427",
+      "digest": "91b7862de35e9fe41692d2ee01e6896daa04804c34735dd981ef6fffa328335c"
+    },
+    {
+      "family": "calibration_qa_00011",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00011_original.npy",
+      "file_sha256": "d17fc8e2f7476c0a4305441f0f34bd2bdc6f4302d46242d1fe979ae6e34262a6",
+      "digest": "791c66876fa06d8628427c0180715b09e744c5cfcb329b3f960a235f581bb1da"
+    },
+    {
+      "family": "calibration_qa_00012",
+      "variant": "alternate",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00012_alternate.npy",
+      "file_sha256": "81a11daba40e1d94df2e10e3fa02c282c88dfd8e24cb0dfef4ba6a37a9ca542c",
+      "digest": "6edd04399d374359a0e7bde7975dded98a072d40335c6cdea54ee0ee265a2b01"
+    },
+    {
+      "family": "calibration_qa_00012",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00012_original.npy",
+      "file_sha256": "7e70adbeef0364a01b7d83a162c84b8faed8a389edf04f5a7b70c851e5fb0ece",
+      "digest": "d39a51d3c5f0350734792d1a523f16a9e72969fc721e1da644101f2f2d9cb81a"
+    },
+    {
+      "family": "calibration_qa_00013",
+      "variant": "alternate",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00013_alternate.npy",
+      "file_sha256": "4acd1b5e7efbb1a8223c06d440706fc6f78d288084ea7aff70bd6ef8a15c999c",
+      "digest": "bc239ddeb54578748c8abe25bc362a21d08a77ccfb3a47632d4cdc4b65ed69ac"
+    },
+    {
+      "family": "calibration_qa_00013",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00013_original.npy",
+      "file_sha256": "b81f40d341c2795b23df7155bc42303d5c2417fbf0b8b5eb2a8ce0ba7d74d1ce",
+      "digest": "808ec57a6b1674bbd630163c45d8d9d2d6f4a7e771b6cc846a50d4f8e04cb934"
+    },
+    {
+      "family": "calibration_qa_00014",
+      "variant": "alternate",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00014_alternate.npy",
+      "file_sha256": "a19a61b3c4cc6025b83d891a41ff199a86bad8d32d9cb6e3aab3fd434720581a",
+      "digest": "2b836a67fe7dbf829b681b54b762bc32b4b3dbd82260103dba2befd2f3716dfb"
+    },
+    {
+      "family": "calibration_qa_00014",
+      "variant": "original",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00014_original.npy",
+      "file_sha256": "cd55485c95343d7b3bc427cccf399a4977be19b72f941fd6c76e274a6d0b1f72",
+      "digest": "a9e68d89b2fd06a77f684df41c6bca3c14f18cd424d69ac6d3f87b3c4b21d392"
+    },
+    {
+      "family": "calibration_qa_00015",
+      "variant": "alternate",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00015_alternate.npy",
+      "file_sha256": "acf34de755580a98135b0ca89fbe9f4af773f2a0d8e672433d3d6379f5d7f2ff",
+      "digest": "ea1332ba769a6cd2ccb6dbb71d4cfe827dcfe731b77cc9e257645bb74923819b"
+    },
+    {
+      "family": "calibration_qa_00015",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00015_original.npy",
+      "file_sha256": "a33176589943b0d86881f4d1c8664ac0a1400110015c60ec558531435b83a363",
+      "digest": "48b5c9755185db36c2125008fa58fac9bc1cf9661679b991c3cd26177e5ca096"
+    },
+    {
+      "family": "calibration_qa_00016",
+      "variant": "alternate",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00016_alternate.npy",
+      "file_sha256": "7e5dcd1d1d0d6206a029097996a363bad85d001c68d57a3fa26bb9b7c3ece573",
+      "digest": "67ff803c65e7804227b75bdc4d32adfdf4855bece3da08536a895c9ee0cf5371"
+    },
+    {
+      "family": "calibration_qa_00016",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00016_original.npy",
+      "file_sha256": "47c967349b751ef1c313602edcc48c1751577a3cfb8ca943086ddb54f859910d",
+      "digest": "4a2b9dd268555f94c82db74deafc54d5a5ec349886736622818a959119a2b5b1"
+    },
+    {
+      "family": "calibration_qa_00017",
+      "variant": "alternate",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00017_alternate.npy",
+      "file_sha256": "4237e7528b94cd70456ca32393783bc423191ddb146fab35eaed7fdf62134c30",
+      "digest": "1a617134cf54ee64456170ffe753172a355b686f2030de66150e2b14e16bf987"
+    },
+    {
+      "family": "calibration_qa_00017",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00017_original.npy",
+      "file_sha256": "c14211bfb90a5a4aa3bbfcb85e36d935623d0685a7ce2fc5a7500685ddd12651",
+      "digest": "4f83f45b0bccf3882f3bb6145f73c05684370cbb7720fa723c556be5efb863d8"
+    },
+    {
+      "family": "calibration_qa_00018",
+      "variant": "alternate",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00018_alternate.npy",
+      "file_sha256": "6e9871cec6790018ec717950e6f07111b129ace6fd8aa5fa0d639bee62958395",
+      "digest": "3d0c6b38930686e5bd25eb95a95caabcf7cd11f8ac05e9a9d5aecbf2e9d59f38"
+    },
+    {
+      "family": "calibration_qa_00018",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00018_original.npy",
+      "file_sha256": "f6f4f046ac18a6b0585e521d234d01c9941c64c20bb997192cb98710b39b3daa",
+      "digest": "b1f2326ae3d24b58270e3ebdf0dd1c79e111c67342e57080cef779f2e4e73c0b"
+    },
+    {
+      "family": "calibration_qa_00019",
+      "variant": "alternate",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00019_alternate.npy",
+      "file_sha256": "02ff04fdae15d0ee167c865b34df2340c0057ec6d5fb595e8b68e2d9abe876ec",
+      "digest": "86fe74faa0873df131efbb6eaebedc0d8a37d8b5e891f3730deb5a377f219d09"
+    },
+    {
+      "family": "calibration_qa_00019",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00019_original.npy",
+      "file_sha256": "5447f20af85b224d24c0fde99caf44c3e41bc2cecd7d9d230643c15c9dcdcb89",
+      "digest": "bf8a9ac54601e3d1b3e15151f797a8a3c4d9950c0679c1b40a8d60e81fd93f68"
+    },
+    {
+      "family": "calibration_qa_00020",
+      "variant": "alternate",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00020_alternate.npy",
+      "file_sha256": "c25464ef5d2be643d7707c7f2341151a8a2df7cf478406a2f57f7df00499665f",
+      "digest": "cf010deec9aa2a51b4ab5690b12ecfd4024f9ed5fc64df3867e7d8cc537be749"
+    },
+    {
+      "family": "calibration_qa_00020",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00020_original.npy",
+      "file_sha256": "90fd730dcdf7ab1145130f137a05de87db57213f06c27633e8fe4f8d9805b8fa",
+      "digest": "867bd27325dfb937f91e2b96de74bebcd9e491b043fde5687cb19a1690a56c36"
+    },
+    {
+      "family": "calibration_qa_00021",
+      "variant": "alternate",
+      "shape": [
+        23,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00021_alternate.npy",
+      "file_sha256": "bece568c1e44cecfbce502152374ca4697efdd3040eac3ef210ebdaa91996598",
+      "digest": "32bc1e3795008d633c16703bcc9495d5dc29e41f49058c206c07f770eb28e430"
+    },
+    {
+      "family": "calibration_qa_00021",
+      "variant": "original",
+      "shape": [
+        23,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00021_original.npy",
+      "file_sha256": "fd6f66b1230ee55a840101c12437bca41d54d32f1ba79e25cb13bf5f3c2ea564",
+      "digest": "6a68ff1aec2993cbd8dec521ab55368971eafe52ffddea6fed1369b173a5a3b3"
+    },
+    {
+      "family": "calibration_qa_00022",
+      "variant": "alternate",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00022_alternate.npy",
+      "file_sha256": "1570821bce6c8e8a57e4c9f99a11f797317fd259fb4a4f795e6ea9ea1a8c73b1",
+      "digest": "8bb26f1746496da5ac043a52176e8f130254472c1d5ece7535a4d66a6fa8c701"
+    },
+    {
+      "family": "calibration_qa_00022",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00022_original.npy",
+      "file_sha256": "2bd12df643352fdcf133976a490a12e8528bdfdb3384ddb18110ff3e09a962d8",
+      "digest": "e2ff710dab85bb1e8db4ffa1a6cb42c06b1400ae45305db9fb8e3ec91931f1bb"
+    },
+    {
+      "family": "calibration_qa_00023",
+      "variant": "alternate",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00023_alternate.npy",
+      "file_sha256": "66948ef753f28903e25b0050985b4984fe5da9a376a9d366b0863f6aea7bd53b",
+      "digest": "9e0c0139b4e4924c57e0455ee38d0719810b58d8690034ccf2b2a3f06b3f806e"
+    },
+    {
+      "family": "calibration_qa_00023",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00023_original.npy",
+      "file_sha256": "338b14a9f7d4d669e0b534005d3db3ddaa728f6d69291643eaf5259387be9bb5",
+      "digest": "19bce8cdc3655e7509b85020113f888d7ea6ac29e688348ab84fdd38cd6e3b3a"
+    },
+    {
+      "family": "calibration_qa_00024",
+      "variant": "alternate",
+      "shape": [
+        23,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00024_alternate.npy",
+      "file_sha256": "638981c42ac042203b105618dcc67a435b911dbfc18863bc558144120e67c0a5",
+      "digest": "b51262c013b6dca4cd1c4e0fe936ce03e59bd27e36bfde8ac4bb7d65b585bb62"
+    },
+    {
+      "family": "calibration_qa_00024",
+      "variant": "original",
+      "shape": [
+        23,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00024_original.npy",
+      "file_sha256": "7e56ead327b79e64b8d9dd190e69d879874b56cd3da4225666dd5775b25b767b",
+      "digest": "fefd85a289cdf06c452ac8f0fc4b24b57f61125ee4cc162e10ad46af189a7ab6"
+    },
+    {
+      "family": "calibration_qa_00025",
+      "variant": "alternate",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00025_alternate.npy",
+      "file_sha256": "6fa283e690ae0804589705f04c39b2095c1a570a99b1dd8cda2485e567d7ad43",
+      "digest": "4aa8c946a58628210b033e169e4c8dc01d32e1c9685a7a99195e8c55dcf4f51b"
+    },
+    {
+      "family": "calibration_qa_00025",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00025_original.npy",
+      "file_sha256": "19d9b7a227a1dff79cf145419bf93263d5d723364d479938f497b71d808ea287",
+      "digest": "8c119ac51221f1f1512fe0f87ef3cdbf6f483d947d80b74731091fbac47d1e96"
+    },
+    {
+      "family": "calibration_qa_00026",
+      "variant": "alternate",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00026_alternate.npy",
+      "file_sha256": "7865f646d5d53a632453561e4ad1810f824a69aa66db4e452059f44c1eacaf95",
+      "digest": "df871de688ec350d43ab4a896f38ce78b2d8f45bebe6866cedee64e55dac2b7b"
+    },
+    {
+      "family": "calibration_qa_00026",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00026_original.npy",
+      "file_sha256": "0bc88d31ad2210f6bcc2d5abefb872654ff7b23e7eee57cdc94f2c338f02c604",
+      "digest": "5cdef269524d5ddf12a4e25432371d78cb28cc6ac34bcfce6b8811d9ff36694c"
+    },
+    {
+      "family": "calibration_qa_00027",
+      "variant": "alternate",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00027_alternate.npy",
+      "file_sha256": "dc543db96de94e12db2c3638400a30a7d9a6055838aa525af8dda5195a5c8205",
+      "digest": "f910cc2e83674295b72e5a0306752c2b0a1894d0ebed1c06997b7ecfb3c231ef"
+    },
+    {
+      "family": "calibration_qa_00027",
+      "variant": "original",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00027_original.npy",
+      "file_sha256": "e4747bd2c0a132bd182ad6d55f333c67f5318c1f547d106bfdeabbb80c14d4be",
+      "digest": "dfb5fcc178302b9f093f09a70faa038391669831b15322a39c0e9a0a132ccf2f"
+    },
+    {
+      "family": "calibration_qa_00028",
+      "variant": "alternate",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00028_alternate.npy",
+      "file_sha256": "b1e09c14eba57889c6509f890d20144a1389786209e485723712c9d8c5bcda79",
+      "digest": "91fc4c6812b167de6b6ee130c6cbc14dbc3aec760fe027ab115e4b8c5671ae92"
+    },
+    {
+      "family": "calibration_qa_00028",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00028_original.npy",
+      "file_sha256": "0540217976c9a8529ed0566d7afcddd06ca98330df1cd07461d4585c8c06c021",
+      "digest": "da6e4eae1f3cccb6c639ad9e63913513b5cff9966bc83847e3376770c6c4234f"
+    },
+    {
+      "family": "calibration_qa_00029",
+      "variant": "alternate",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00029_alternate.npy",
+      "file_sha256": "517d429f9a6abdef723dfd71e6566e9604b41f656ae9d165002ce0ca6673f286",
+      "digest": "b343679ccc0b707a13da6171a919acba0d2af87bbe9dd044ac0b7bc03592a875"
+    },
+    {
+      "family": "calibration_qa_00029",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00029_original.npy",
+      "file_sha256": "f2bf0ed9c8efcd550e27373da8dbb0d491e36bfad1b66a636091f8d76dfb361c",
+      "digest": "3635a070dd0d8d0fd0b2bbf7dc6473a7bf2fe2bb49bb3a1379651fc383cbca25"
+    },
+    {
+      "family": "calibration_qa_00030",
+      "variant": "alternate",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00030_alternate.npy",
+      "file_sha256": "a3e1ce8705fffccf612b4c3c4340acb76d3429a3b6be53c5e39d0e3942c800b5",
+      "digest": "4ab40c4435dca1a2a0a029bb14327163c73f246fc868f8fc8ffaf3a1ad8510dc"
+    },
+    {
+      "family": "calibration_qa_00030",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00030_original.npy",
+      "file_sha256": "fba18f61cb31c8d6e77a2be757fb30806bda6edf04bb6b8dc23d318d63d3f672",
+      "digest": "447dc5c41b490772f247f417ad45afe8cb0333a74bd10ca788546e954543239b"
+    },
+    {
+      "family": "calibration_qa_00031",
+      "variant": "alternate",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00031_alternate.npy",
+      "file_sha256": "0160e523a7d3ab8769aa4fefb58c10d94e10749800ba08da5871a97f5005e4ba",
+      "digest": "803fed0db232f56212b20f9e5a28d6341420cb90333b95e5a949aa9cf96d6eb0"
+    },
+    {
+      "family": "calibration_qa_00031",
+      "variant": "original",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "calibration_states/calibration_qa_00031_original.npy",
+      "file_sha256": "ff1747b5c08d5404b9df0466a2a66187a261902ec4a08ef4d793de835f525a97",
+      "digest": "88b4d6433d7b5b67a9439ee8c2cad68d0f3f8d9c7d288c00db3a85b7513c8abd"
+    }
+  ],
+  "heldout": [
+    {
+      "family": "heldout_qa_00000",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00000_original_generated.npy",
+      "file_sha256": "68b576b0c70880e43d1d1e3da06b1f6cea01c6c2f448887cdd1f23daea8a62c9",
+      "digest": "d0c5dd2a8c36ae449318e4e5e57c9a08e1e8563d4ea794cf4ccc748658848129",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00001",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00001_original_generated.npy",
+      "file_sha256": "209a7b82d31a9ba38e0e745a426c6f3f8596a8dd93c8e0b2f9c4801a4471f312",
+      "digest": "7f9923d923835e27100f7f799c4b0bc2995ee48f15b472094db46e0d5507ea10",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00002",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00002_original_generated.npy",
+      "file_sha256": "33b46bb9db888e98f69d3a76c1893ba1b0bce60fa7157083ee3dbfab53dc86e6",
+      "digest": "cd11f7bfd89f124ca25f34d29f83c167cfb4de63391630b91b5038a88dc3fc02",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00003",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00003_original_generated.npy",
+      "file_sha256": "9553339fc785255ebb6dc2a50b9cde09e6ac3ea78e78eefdc572473769e262e9",
+      "digest": "69ddab31d7b0b93a5c15e869aa1453ca7298bf7c67353e17c535c7cb8469724d",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00004",
+      "variant": "original",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00004_original_generated.npy",
+      "file_sha256": "eee28c4cd98dc58421c2e4e67eb1933709711014235e6aa8d9371c8a48675af5",
+      "digest": "70c31df843427aee56ab8e50c82ac4ab3fb9b5869833ca417de0ecca814dd6ec",
+      "wire_bits": 140864
+    },
+    {
+      "family": "heldout_qa_00005",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00005_original_generated.npy",
+      "file_sha256": "a5543110a95ee159b2855403fd536f35df47d8fcc6b3ca082cd243dff53d0419",
+      "digest": "8d536ae508257b3e84653b97033025f4998d73e0001ac544d697068d29d1ce63",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00006",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00006_original_generated.npy",
+      "file_sha256": "c784b10273250fc5f0b016dafd8324129b802c60b8ee495cce5760b276650913",
+      "digest": "dddc07afefcb024a0b9f40b35fe9071cc9290b49770e8e307c45964ecb3045b8",
+      "wire_bits": 111968
+    },
+    {
+      "family": "heldout_qa_00007",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00007_original_generated.npy",
+      "file_sha256": "374e60012edf0218e9190ff219d9781e02354067c1c01127d22a4e529dacd4e8",
+      "digest": "a065a1cdf834516c553ea8ce327cc5b182974282f5b7fcc4189027c70520f540",
+      "wire_bits": 128480
+    },
+    {
+      "family": "heldout_qa_00008",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00008_original_generated.npy",
+      "file_sha256": "7d2cc2fde8676c2777b3ba83355f388efac073d3f519072612655d3392c7ceed",
+      "digest": "f26298ed2ac45dc407a1443878cda85a57fb7dae4720b362c5aa6ac213f3e5b2",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00009",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00009_original_generated.npy",
+      "file_sha256": "c561a13a4c3fc933eca21c0130bc9f467ef87433483549fe8bdc6c4d7de3223a",
+      "digest": "dd2f8e496a540cb0e2b4769db9785a1903f21a82d2b1415cb8a2f137eb90da8a",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00010",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00010_original_generated.npy",
+      "file_sha256": "44a6ce485b158278a2f82cc3f63cff10278c5d9a547b60d8d781e35f5ce81814",
+      "digest": "7a51e0cd7dabbc0b6f1aa27ec4ec333156dac1ee5a812c44de2ea9915dde3e8a",
+      "wire_bits": 128480
+    },
+    {
+      "family": "heldout_qa_00011",
+      "variant": "original",
+      "shape": [
+        42,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00011_original_generated.npy",
+      "file_sha256": "0a16470b05f2a431c8e6da9a9c15678a8ab43d21ffd03b1ee948285a9f24ff16",
+      "digest": "e9f18f009c4d51ed730c555e3515ad158b0a4d58f3d2d25d1eb2de33eb71c236",
+      "wire_bits": 173888
+    },
+    {
+      "family": "heldout_qa_00012",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00012_original_generated.npy",
+      "file_sha256": "92e1050ca78d0e9621066d4e4a4e41cff365d71f4c7f32466390da39514a0d45",
+      "digest": "e9a8305347fd13076eb84d45e152c79e657346d4b4112e4e14095712d92e964a",
+      "wire_bits": 111968
+    },
+    {
+      "family": "heldout_qa_00013",
+      "variant": "original",
+      "shape": [
+        30,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00013_original_generated.npy",
+      "file_sha256": "c4f2eee864587105451bd13df71703b2b5ffe6db283c85ea5d22ab471d34f397",
+      "digest": "a128bdb5e24a56d6a2d0095f518bbda54180307dcb6ac27f83af43a4004ce202",
+      "wire_bits": 124352
+    },
+    {
+      "family": "heldout_qa_00014",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00014_original_generated.npy",
+      "file_sha256": "262b8e58011f38f1241775fc437340cbf388ed03f356affb79885f20b935f08a",
+      "digest": "05d828aeecb061b80e173ebbb41737cc31cfd3c036b2dd870962147572cf1885",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00015",
+      "variant": "original",
+      "shape": [
+        23,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00015_original_generated.npy",
+      "file_sha256": "8462ef7bf7e92df75ad67586f653612a930bfb7fefc077381f58290c8fdb69da",
+      "digest": "59a51331c01a507cae0d57274d7ce897ab7a1039c49d1f5bc639a5ec5f8f0dd0",
+      "wire_bits": 95456
+    },
+    {
+      "family": "heldout_qa_00016",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00016_original_generated.npy",
+      "file_sha256": "2d91ffb0a647cec0c2b3ff8b21f3a6e69dfc6ca98a7b0d98d938cf9d4270784f",
+      "digest": "f0bb42a7a64c0cc15db451edc988a5e1c2919b487ecadb866b35172e292149b0",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00017",
+      "variant": "original",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00017_original_generated.npy",
+      "file_sha256": "7abea4cc17fbf6c611cd0cf5d570ecba39b9482e0b9d362a291536f241288944",
+      "digest": "3e32bf1aee114ffd6f056f454ba6b1ab6a1ecd7783dbbfae253b55e66e4e4d52",
+      "wire_bits": 165632
+    },
+    {
+      "family": "heldout_qa_00018",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00018_original_generated.npy",
+      "file_sha256": "89be10dbc5c3e0bfdf4008957f9a92284b10559dc14f2548f2cc0f341dc87af2",
+      "digest": "d47d46d790725f4f2ac42ed73d8c2815cba665e86460f71b6abedbd07fe56070",
+      "wire_bits": 99584
+    },
+    {
+      "family": "heldout_qa_00019",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00019_original_generated.npy",
+      "file_sha256": "47a330f6c273fdab27bc38905e9c9bf6763c0b280fe5016c1d6777a1bdf476a9",
+      "digest": "3c963cd1687c561c6a856073d7574b05efcffa4cab256c6d0071381f122321ef",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00020",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00020_original_generated.npy",
+      "file_sha256": "e9fc71c813252e78046b88e1adc37c777f1cb2ecfdd3b6224bc5b32ffa1ff3df",
+      "digest": "991579ae183bdb3271dcfb5ce4f0226ef5c566b4cc115dceb182240bc8cdc0c8",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00021",
+      "variant": "original",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00021_original_generated.npy",
+      "file_sha256": "5ea70aa175e947d6a606916ebbd3198b11cf6df190c3fb4e9983319f407d277d",
+      "digest": "b6d9fee83ba2b52f8e9242008848b51a122ec7edad520c6b18818d6384420718",
+      "wire_bits": 107840
+    },
+    {
+      "family": "heldout_qa_00022",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00022_original_generated.npy",
+      "file_sha256": "fdd3ed52d28ce7e88d804d964c4dc3a1740e6c7cbd67ce1db5bd9fbec8f603f4",
+      "digest": "f7cd4906114c832d4ce9d919ad1dd3d3c1a7feff1750c17ef39bf57c137092f4",
+      "wire_bits": 136736
+    },
+    {
+      "family": "heldout_qa_00023",
+      "variant": "original",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00023_original_generated.npy",
+      "file_sha256": "e8fb7473cec339676679cb2e34652699abf648da9410ab3a4e58451e2c84dd93",
+      "digest": "5fa0f84192a798320361323f72a628395a43d150e3e712c63ab778f72350fa4d",
+      "wire_bits": 165632
+    },
+    {
+      "family": "heldout_qa_00024",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00024_original_generated.npy",
+      "file_sha256": "f74a4dac7b8829804c4df338047645f8be7fb1e4ef308b1c466fa530ec7d88d6",
+      "digest": "f77ebd90df0da07e76cac68b4ced3aa5d91e9bd6e3fade395e14f788aa127c7d",
+      "wire_bits": 111968
+    },
+    {
+      "family": "heldout_qa_00025",
+      "variant": "original",
+      "shape": [
+        29,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00025_original_generated.npy",
+      "file_sha256": "abd53f141d0c73f75c24a7da667efdd7b9bf9e644aa76c39ec177b85e7e4994c",
+      "digest": "4030820f8cb2b6b5996b94eb4813a45c8cb0f94a138534d19eded21fad041b55",
+      "wire_bits": 120224
+    },
+    {
+      "family": "heldout_qa_00026",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00026_original_generated.npy",
+      "file_sha256": "2875b7b4aca7d6f07581399f2f384e1afd4a55e868a9d916c2bae97eb207dd7c",
+      "digest": "baef1a24aed566b13cfb4623be92cc0f15bea40e9c22e7ff2d7535b9bbd8fc84",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00027",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00027_original_generated.npy",
+      "file_sha256": "08f8f0667451e430236fbe10693f8f3acbfcae786c00721969caaea77007dfe0",
+      "digest": "00858014ee9d97ca2f3c0e23c15f951b593f7828a7a6a16737668427b287b00c",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00028",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00028_original_generated.npy",
+      "file_sha256": "7872624f5a15b10237cf296dddf9fb7b992f90467e0fb4e000b757ac9664a152",
+      "digest": "b6d263f01afd704100fcb1513f1b5edfadc7f36ad05a86d7059fc557a84a75be",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00029",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00029_original_generated.npy",
+      "file_sha256": "3b29941d8cf880cfdf059cfa1168b9604598ab3158e12c94ff4628c3af4c759f",
+      "digest": "8f4f320d7751147655e3628bb0a2835d421e5b139c10f1436071cf5729d5f680",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00030",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00030_original_generated.npy",
+      "file_sha256": "6d506e5960bac841d089b6e09f11d8120f7897d3d2ae366434b74e61fabf6314",
+      "digest": "f97c733134af841b88b0112e027ce121478fe7a6e8f9a4989a2c63277e41ccf7",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00031",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00031_original_generated.npy",
+      "file_sha256": "34e80e2bba97535b0c3620c6e1582ff2abcebde4b4ab8b3f284422fb677236d1",
+      "digest": "d478b31f0ede80a1591b643cedc5ae0918353bbed355cc5d75d3811a724a5443",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00032",
+      "variant": "original",
+      "shape": [
+        42,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00032_original_generated.npy",
+      "file_sha256": "9fdc692750788361dfc9eb82e3e92e57acfabdfe5eb16f66c85b16072a7b1052",
+      "digest": "50c4447c8364f2d4309c91d03fc322f428060d7b60677fe6d6a9e5a3761d4921",
+      "wire_bits": 173888
+    },
+    {
+      "family": "heldout_qa_00033",
+      "variant": "original",
+      "shape": [
+        29,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00033_original_generated.npy",
+      "file_sha256": "3d0ef1b515ad97e71a89db0ca95508ecd69b0f9b62a9937d8fc050ab1f76a2b7",
+      "digest": "c63e23cda57594e59989796dac65a6140a0dae19bc56f3fa589ddc0933e0586e",
+      "wire_bits": 120224
+    },
+    {
+      "family": "heldout_qa_00034",
+      "variant": "original",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00034_original_generated.npy",
+      "file_sha256": "cdf8e70c4fc1171368a76082bd8ebfc05e3cb03f89903563d8c9a82ba3d3a907",
+      "digest": "5acc82b4c7ede37ef34c00760e4f2b5c95b17a6158a698f9805c12d6a448a694",
+      "wire_bits": 140864
+    },
+    {
+      "family": "heldout_qa_00035",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00035_original_generated.npy",
+      "file_sha256": "f155b0634a2cc787741dfac99b2f2afe2ccf34c32d41994fc13d5e8512dec843",
+      "digest": "b01d0da9238828ac3603c3b4f7e1325fa8cd8173b0f7fe78ef9e1392dbe4b5b0",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00036",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00036_original_generated.npy",
+      "file_sha256": "d25137ca93879796665886bfa834ab558d9cc30ceac24e17205b66002b18ed15",
+      "digest": "264be8e2f681b8908f99924f29c121836300b99e61448e603214666777f80c5a",
+      "wire_bits": 99584
+    },
+    {
+      "family": "heldout_qa_00037",
+      "variant": "original",
+      "shape": [
+        29,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00037_original_generated.npy",
+      "file_sha256": "204c7a1422c8ab9672c08e9792068342696bcf4e9f509296a3238c4d8ec0f6c7",
+      "digest": "1d8e2cc939588b71d78b9fbe1c48f86d576b23568ab21d0604366972de0095c3",
+      "wire_bits": 120224
+    },
+    {
+      "family": "heldout_qa_00038",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00038_original_generated.npy",
+      "file_sha256": "a3513c0517c334b61de685c9d38089d18864231c2478bf041310baa5eb0f8d18",
+      "digest": "7cf5e678e8fab127a35ac7dc4575129e4e814db92831bec0fb2766035aa1ac2c",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00039",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00039_original_generated.npy",
+      "file_sha256": "44e1833e8eab4444f9ee38f5231bfc71a1944911261a5e4623ce8d8059e51cc6",
+      "digest": "54c0ba23c37915e1b5bb868ee88339c2e3af822c5699d35e725218d5ae36f3ce",
+      "wire_bits": 111968
+    },
+    {
+      "family": "heldout_qa_00040",
+      "variant": "original",
+      "shape": [
+        31,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00040_original_generated.npy",
+      "file_sha256": "1c4cf65309f57fe0fc21d8b17cafa4c4152b9e8d5d925e9b2e0ae4655f3b6c67",
+      "digest": "2fb4eb3a1bc76757754d26d8079f5c2c6a513b92cc3d31df233aece6b96f451f",
+      "wire_bits": 128480
+    },
+    {
+      "family": "heldout_qa_00041",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00041_original_generated.npy",
+      "file_sha256": "93a55cc48d8fd8051abba0003b31ee7b66d863dba6406c885d791620fa62945b",
+      "digest": "f5915b98d326db163ac4c6e2852f0dd019cc972fcc840ba93fbfd369cda2d15f",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00042",
+      "variant": "original",
+      "shape": [
+        24,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00042_original_generated.npy",
+      "file_sha256": "1cacfe3f318fa9d84548bc688bc825c5d5d17017f8cb83b19acb4d69b28e0f50",
+      "digest": "ca117401018fc4c635850dd3fba32cd09bd0f6add4ed31e4cbf7220979b9c8f8",
+      "wire_bits": 99584
+    },
+    {
+      "family": "heldout_qa_00043",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00043_original_generated.npy",
+      "file_sha256": "fec0b44af0acb80281836ae08d3c64543b825b517c0a18fc71768ab5ae7b287b",
+      "digest": "82d779613ae4ce0c3884c0225de7d171064c8322bf0d1447d1eb4cf1de0a57a4",
+      "wire_bits": 136736
+    },
+    {
+      "family": "heldout_qa_00044",
+      "variant": "original",
+      "shape": [
+        36,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00044_original_generated.npy",
+      "file_sha256": "8d62f66b3f1ff2e3bb7d900059a2cf5afe16ab27bac432c578e2427020682049",
+      "digest": "8ce4ac81435ac8ea8a2fad1de64f76f2923dcf3230d3d193e301bef3543d500a",
+      "wire_bits": 149120
+    },
+    {
+      "family": "heldout_qa_00045",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00045_original_generated.npy",
+      "file_sha256": "606b1c0ee6a164294e080a418a964e4f3165f4e0ec40eaf45b64d3ae877f4e79",
+      "digest": "0abf01320356e698e15c9a2486603b3432a8da3e0e505e21c6caf2f65aab9ded",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00046",
+      "variant": "original",
+      "shape": [
+        33,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00046_original_generated.npy",
+      "file_sha256": "98aa71a1610b309be38cc3bdb56699228cce61fedd489c2ae0a095fd37987ba1",
+      "digest": "8927bdb4d7c13a4b7ba04fc6773a25bef04d1b642d656e344b35dc0e0daa3e1b",
+      "wire_bits": 136736
+    },
+    {
+      "family": "heldout_qa_00047",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00047_original_generated.npy",
+      "file_sha256": "1e0e981333804b2380c46c24faaea262e0209dc1079d95ba91ff459b221a4c79",
+      "digest": "a46c9d8eb26c6d3bc60be9dec872710f8f4123e4359f0ccb7058609c0bd899e7",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00048",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00048_original_generated.npy",
+      "file_sha256": "95b88302b75011303eec72f99fe2fef8061d419c53726175064d1e1359946b3f",
+      "digest": "2692dda182495aa25d1dea3fefee2b8e8286ac7ce43bf067a33df29c49c14400",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00049",
+      "variant": "original",
+      "shape": [
+        32,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00049_original_generated.npy",
+      "file_sha256": "1455f6e86eec69292f544a3a7be466faeae8544f1a58cfef685ca4c2211c2da2",
+      "digest": "a20eee9ac0dc5ac7c74fa9ce7fd63cdf6bd3947c7ac377e7843782eb790ee76d",
+      "wire_bits": 132608
+    },
+    {
+      "family": "heldout_qa_00050",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00050_original_generated.npy",
+      "file_sha256": "b4d7f0ff662a6eba9c4d07e83f45d906961c85774ee70f024227c4c1fbca22f1",
+      "digest": "3bc36642eaa60c98b6a3e3f8119c29ee2be8bc781a6ae24b1c215c4c29eb162f",
+      "wire_bits": 153248
+    },
+    {
+      "family": "heldout_qa_00051",
+      "variant": "original",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00051_original_generated.npy",
+      "file_sha256": "69aacf44f02c67e058eec1e8e91847837f2b6e21421fad30f61746896e114dbd",
+      "digest": "3da98888a854468227dedf1c0e90b871224beef52b739ad820fd7328c6703ac9",
+      "wire_bits": 107840
+    },
+    {
+      "family": "heldout_qa_00052",
+      "variant": "original",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00052_original_generated.npy",
+      "file_sha256": "5dafdf83eb29f2769cd56a181b00d9a8ee3891d7974356f16bbe16553e53a3d7",
+      "digest": "b22f9e71cbb97a741f945c6d0760d298a7c9505f2b093acf05917ca234cfecc3",
+      "wire_bits": 140864
+    },
+    {
+      "family": "heldout_qa_00053",
+      "variant": "original",
+      "shape": [
+        37,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00053_original_generated.npy",
+      "file_sha256": "895e217ecc64aa34c3aab7346756ef7dab9792220484aabd8bde810e64172f14",
+      "digest": "77fc26c59301bcc9a5f024530858654ca5cf38eb88a15b909a717fd3761e6b77",
+      "wire_bits": 153248
+    },
+    {
+      "family": "heldout_qa_00054",
+      "variant": "original",
+      "shape": [
+        25,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00054_original_generated.npy",
+      "file_sha256": "8a6b8530e9e44e5a6f62b3179dbf0ee3fb2f9684b813e40392ccb641c2be7df4",
+      "digest": "d9aa25458766cfa42360777f2e9445845777d36b3cf0a1ae906a9a78130a28b5",
+      "wire_bits": 103712
+    },
+    {
+      "family": "heldout_qa_00055",
+      "variant": "original",
+      "shape": [
+        29,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00055_original_generated.npy",
+      "file_sha256": "dc643e5183ebcf809ae4e7000b303016a3769dda6c240bfd9e447a4bfcc46ec1",
+      "digest": "bc39b9ad071be27b520bd3b9d604bab5ba7751a882d179b7c16fea54f3069edc",
+      "wire_bits": 120224
+    },
+    {
+      "family": "heldout_qa_00056",
+      "variant": "original",
+      "shape": [
+        39,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00056_original_generated.npy",
+      "file_sha256": "6f1dbfb4ff5594e037215ee98929ab4de85430cb877efe2c56217c528eff3d93",
+      "digest": "c97f0fd60f3a7717cf504413be827695b1289062bcf90c819f75090188ebf197",
+      "wire_bits": 161504
+    },
+    {
+      "family": "heldout_qa_00057",
+      "variant": "original",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00057_original_generated.npy",
+      "file_sha256": "61897654f719b2ff41d1e7d296c981767cc9a850115d4398fd03b09a77a562b2",
+      "digest": "988e2ff5f4503efabba6e209c6be5b4dda5b178f6e48f8d3346f1279a88f0a57",
+      "wire_bits": 107840
+    },
+    {
+      "family": "heldout_qa_00058",
+      "variant": "original",
+      "shape": [
+        34,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00058_original_generated.npy",
+      "file_sha256": "dbf21e1faf5ca022408097faa6631eedd4d1d3e7c7beedb544d1e411017cecd9",
+      "digest": "c6bba05ff7edf693ccaa9aee60e1726cea07ecd9fdc0bb5634ef18ea9dfbb617",
+      "wire_bits": 140864
+    },
+    {
+      "family": "heldout_qa_00059",
+      "variant": "original",
+      "shape": [
+        40,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00059_original_generated.npy",
+      "file_sha256": "c7afccad8da05328d12bce15b5065fb71707af9aee3186dabd41ec9b905c7a76",
+      "digest": "96a6900909fb7a2e404ec5fb385eb6760a3d5415648293f32494c30b6cfff1fb",
+      "wire_bits": 165632
+    },
+    {
+      "family": "heldout_qa_00060",
+      "variant": "original",
+      "shape": [
+        26,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00060_original_generated.npy",
+      "file_sha256": "0ba13d7ac969aa4ae76aa68199da25038931dd73e9ec67b9f74bcd6ba0bde4cc",
+      "digest": "1630dc5a86c529baa8a307a097edee24e6e6cb96cdd8b3b32196069bf0a97555",
+      "wire_bits": 107840
+    },
+    {
+      "family": "heldout_qa_00061",
+      "variant": "original",
+      "shape": [
+        30,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00061_original_generated.npy",
+      "file_sha256": "4aa5a33c2da02ca06e728963df74bdc74e8aaef5bf15b336ee70d4acb83336b5",
+      "digest": "bbbe3ead5cc388a00cf4c0f97d395f5fe2588d2c325b3d7f4dabbc5d42f58da4",
+      "wire_bits": 124352
+    },
+    {
+      "family": "heldout_qa_00062",
+      "variant": "original",
+      "shape": [
+        38,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00062_original_generated.npy",
+      "file_sha256": "353fe82cfd57b68744303f1e22a851e196d8718d16dc3fa3295ca52b074b51bd",
+      "digest": "61ab62f36fbbc004dcbaf45a08bd755959103cc08f9bbe589656a1d03af33a4c",
+      "wire_bits": 157376
+    },
+    {
+      "family": "heldout_qa_00063",
+      "variant": "original",
+      "shape": [
+        27,
+        4096
+      ],
+      "file": "llama_sender/runtime/stage/sources/heldout_qa_00063_original_generated.npy",
+      "file_sha256": "445e0dac0b7b21876fbd631956afeba8985f2a6558c664283b077f1a64154c4b",
+      "digest": "c0401f9afd4fc4870dee901a97346b135b05310e84404f43fa93c7d406705edf",
+      "wire_bits": 111968
+    }
+  ]
+}

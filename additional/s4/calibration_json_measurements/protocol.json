@@ -1,0 +1,20 @@
+{
+  "scope": "Reviewer-requested exploratory sensitivity analyses on the original frozen families. The published primary endpoints and analyses remain distinct.",
+  "R1.4": {
+    "cells": ["llama_qa", "llama_nav", "qwen_qa", "qwen_nav"],
+    "calibration": "Use original 32 independent calibration families per task, both original and alternate variants; run the frozen sender instruction, generation policy and state capture. Preserve each generated message, including wrong ones.",
+    "fit": "Rank 512, original PCA fit, layer, quantization and tokenizer. Never fit or tune on held-out spans. Report exact canonical matches and calibration explained variance for each fit.",
+    "estimand": "On the same 64 generated original held-out spans per cell, compare pooled pre- and post-packet squared errors. Use the frozen canonical calibration mean to normalize both fits; also report own-mean denominators and paired family bootstrap 95% descriptive intervals for the common-denominator difference.",
+    "unusable": "An out-of-contract calibration message is recorded, never substituted with an oracle message. If any arise, refit BOTH bases on the same remaining independent family/variant keys. Report exclusions and counts; stop rather than fit below numerical rank.",
+    "claim": "Reconstruction sensitivity only. This experiment does not measure downstream success under the new basis."
+  },
+  "R1.7": {
+    "design": "Compare historical unconstrained to newly constrained Qwen navigation responses on exactly the same 64 generated-original families, High, zero loss, all three channels (text, raw, PCA). Use byte-identical B inputs and the frozen model and planner.",
+    "grammar": "Select the most likely allowed token at each greedy decoding step. Only public dimensions, JSON delimiters, the literal grid field and arbitrary ./# cell choices are provided. Bounded optional whitespace outside strings, max 8 characters at each boundary; special end tokens follow completion. Allow the original UNKNOWN abstention. The true map, its individual cells, and routing success are unavailable to the constraint.",
+    "primary_outputs": ["raw format compliant", "route succeeds", "strict pipeline succeeds", "exact predicted map", "abstains"],
+    "comparisons": "For each channel, report constrained and historical free counts and paired discordances. Within each decoder, compare each numerical channel with text. Also report the constrained minus free change in that paired contrast with a descriptive family-paired bootstrap interval. Technical failures remain failures of execution; do not impute zero.",
+    "baseline_comparability": "Record frozen model/runtime identity and verify baseline packet, receiver-input and injection identities against historical rows. Re-execute four predetermined free-decoding anchors per channel (sorted family indices 0,16,32,48) on the same model load; require complete output-token identity with the historical record. If an anchor differs, rerun the entire free arm before attributing differences. The intervention concerns receiver decoding, not packet generation or the budget."
+  },
+  "bootstrap": {"draws": 20000, "seed": 4756211, "resampling_unit": "family, paired within cell"},
+  "resources": "CPU scoring separated from B inference. The B-only worker receives only B view, corresponding packet and public model resources."
+}

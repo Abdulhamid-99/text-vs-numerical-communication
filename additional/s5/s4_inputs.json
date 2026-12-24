@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "file": "precision/state_measurements.zip",
+      "member_chain": [
+        "state_measurements.zip"
+      ],
+      "sha256": "84e862f760c5cb0421cb4a4d981525767157df41fa06e3e670df1684ce7ae1a4"
+    },
+    {
+      "file": "calibration/calibration_json_measurements.zip",
+      "member_chain": [
+        "calibration_json_measurements.zip"
+      ],
+      "sha256": "8e3cd8f1be21d66765fd4e7212c73ba362c1b6ce8e43a20f7e90ff63929bd6e3"
+    },
+    {
+      "file": "fit_sensitivity/full_reference.csv",
+      "member_chain": [
+        "calibration_json_measurements.zip",
+        "tables/llama_calibration_qa/observations.csv"
+      ],
+      "sha256": "b43202104c4e8f9ad25ec18d9adf0da808af54232e443d0821bd9eb97e503395"
+    },
+    {
+      "file": "robustness/measurements.csv",
+      "member_chain": [
+        "second_encoder_measurements.zip",
+        "measurements.csv"
+      ],
+      "sha256": "34c21b782f205f82492f50bcb0b0333a51166936076aaf4225b12347e39eb345"
+    }
+  ],
+  "public_s4_sha256": "6f4c14aa53c99a7267bc839af630545ba0775ee1cebd6bee8276abd7623ec605",
+  "round_1_bundle_sha256": "8232bcd5d63bf09242c5aa9660e2049873d1cd3ef53eb5d848bc4f317b33fca6",
+  "s4_sha256": "6e0d164b97ec418fdd96685d61ab3dbfe306566ba28429e9ffa45b931530d03d"
+}

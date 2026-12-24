@@ -1,0 +1,77 @@
+[
+  {
+    "model": "llama",
+    "task": "private_multidocument_qa_v1",
+    "fixed_precision": "int8",
+    "adaptive_ranks": {
+      "512": 25,
+      "479": 6,
+      "392": 7,
+      "450": 4,
+      "494": 3,
+      "402": 6,
+      "364": 2,
+      "511": 2,
+      "382": 3,
+      "464": 3,
+      "425": 1,
+      "413": 2
+    },
+    "adaptive_mean_bits": 117716.5,
+    "text_mean_bits": 390.75,
+    "adaptive_success": 51,
+    "text_success": 52,
+    "adaptive_admitted": 64,
+    "changed_adaptive_calls": 39,
+    "int4": {
+      "high": 51,
+      "low": 51,
+      "admitted": 64,
+      "mean_offered_bits": 66974.5,
+      "mean_sent_low_bits": 66974.5
+    },
+    "int8": {
+      "high": 51,
+      "low": 20,
+      "admitted": 25,
+      "mean_offered_bits": 132414.5,
+      "mean_sent_low_bits": 42125
+    }
+  },
+  {
+    "model": "llama",
+    "task": "private_planned_navigation_v1",
+    "fixed_precision": "int8",
+    "adaptive_ranks": {
+      "512": 31,
+      "452": 8,
+      "481": 7,
+      "384": 2,
+      "404": 4,
+      "319": 1,
+      "427": 8,
+      "349": 2,
+      "294": 1
+    },
+    "adaptive_mean_bits": 58758.5,
+    "text_mean_bits": 285,
+    "adaptive_success": 54,
+    "text_success": 50,
+    "adaptive_admitted": 64,
+    "changed_adaptive_calls": 33,
+    "int4": {
+      "high": 48,
+      "low": 48,
+      "admitted": 64,
+      "mean_offered_bits": 33304.5,
+      "mean_sent_low_bits": 33304.5
+    },
+    "int8": {
+      "high": 52,
+      "low": 29,
+      "admitted": 31,
+      "mean_offered_bits": 65592.5,
+      "mean_sent_low_bits": 26499.5
+    }
+  }
+]

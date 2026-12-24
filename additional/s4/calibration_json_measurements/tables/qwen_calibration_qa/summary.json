@@ -1,0 +1,48 @@
+{
+  "model": "qwen",
+  "task": "private_multidocument_qa_v1",
+  "baseline_only": false,
+  "heldout_families": 64,
+  "usable_calibration_variants": 64,
+  "independent_calibration_families": 32,
+  "excluded_variants": [],
+  "exact_canonical": 64,
+  "rank": 512,
+  "coefficient_codec": "int4",
+  "retained_calibration_variance": {
+    "canonical": 0.9809549395487365,
+    "generated": 0.9809549395487361
+  },
+  "pooled_rse": {
+    "projection": {
+      "canonical": {
+        "rse_common_pct": 13.593864241470698,
+        "rse_own_pct": 13.593864241470698
+      },
+      "generated": {
+        "rse_common_pct": 13.593864241470419,
+        "rse_own_pct": 13.593864241470419
+      },
+      "generated_minus_canonical_pp": -2.7709835905456577e-13,
+      "descriptive_95ci_pp": [
+        -1.4856060802332118e-12,
+        8.962951317572716e-13
+      ]
+    },
+    "quantized": {
+      "canonical": {
+        "rse_common_pct": 21.433914976319265,
+        "rse_own_pct": 21.433914976319265
+      },
+      "generated": {
+        "rse_common_pct": 21.43391497631437,
+        "rse_own_pct": 21.43391497631437
+      },
+      "generated_minus_canonical_pp": -4.894359737876531e-12,
+      "descriptive_95ci_pp": [
+        -1.1265823814144942e-11,
+        1.3015991435520307e-12
+      ]
+    }
+  }
+}

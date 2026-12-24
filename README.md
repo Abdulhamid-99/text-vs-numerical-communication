@@ -5,20 +5,28 @@ Department of Computer Science, Islamic University of Madinah, Saudi Arabia
 
 This repository accompanies our study of what two agents can communicate under a shared message budget. In the first experiment, a sender observes private information and sends generated text or a packet of model states to a second language model. In the second, a remote receiver uses a text message or a quantized query vector to rank documents. These tasks have different receivers and are evaluated separately.
 
-The [development history](history/README.md) traces the May 2026 pilot through the September state-transfer work, the October retrieval experiments and the November reproducibility release.
+The [development history](history/README.md) traces the May 2026 pilot, the original experiments and the two releases.
+
+## Additional experiments in [v2](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/v2)
+
+The follow-up experiments use the same held-out families and queries. We tested matched int4 and int8 coefficients, adaptive PCA rank, calibration on generated messages, constrained navigation decoding and a second retrieval encoder. We also evaluated two small-model QA implementations and checked the sensitivity of the estimates to the calibration families and retrieval groups.
+
+The [results and code index](additional/README.md) links each analysis to its data and scripts. The [rerun guide](additional/RERUN.md) covers offline checks, five fresh PCA fits and new model runs. The [verification record](additional/VERIFICATION.md) lists what we reproduced in each case. The original protocol, comparisons, S1 to S3 and [November release](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/experiment-records-v1) remain available.
 
 ## Reproduce the results
 
 The [experiment records release](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/experiment-records-v1) contains all 2,816 nonempty state-transfer packets and two extracts from the ArguAna model-call logs. [Download the ZIP](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/download/experiment-records-v1/experiment-records.zip) to check the original packet bytes with the [offline replay](state_replay/README.md).
 
-For the fastest independent check, create a Python 3.13 environment and install the packages below. The verification itself runs offline on a CPU.
+Use a fresh Python 3.12 or 3.13 environment for v2. The commands below check both the original study and S4–S5. After installation the checks run offline on a CPU. They use the records in the checkout and require no separate downloads, model weights or GPU.
 
 ```sh
 python -m pip install -r requirements-replay.txt
 python verify.py
 ```
 
-The same checks can run in a Linux container. Build the image once, then run it with networking disabled:
+To check just the additional experiments, run `python -B additional/verify.py`. The checker stops on an incomplete record, a digest mismatch or a failed comparison. Use the pinned SciPy version for exact reproduction of the PCA interval table.
+
+For the same checks in a Linux container, build the image once and run it with networking disabled.
 
 ```sh
 docker build --platform linux/amd64 -f Dockerfile.replay -t paper-cpu-replay .
@@ -29,6 +37,7 @@ The state-transfer results cover 64 paired families for each of two tasks, teste
 
 | To reproduce | Instructions |
 | --- | --- |
+| Additional experiments, supplementary tables and sensitivity analyses | [S4 and S5](additional/README.md) and [fresh runs](additional/RERUN.md) |
 | State-transfer messages and answers using the two language models | [Docker, frozen inputs and model runs](state_transfer/README.md) |
 | State-transfer scores from the recorded receiver answers and delivery decisions | [Offline state-transfer replay](state_replay/README.md) |
 | ArguAna messages, byte counts and rankings from the benchmark and the encoder | [Retrieval experiment](retrieval/README.md) |
@@ -37,7 +46,7 @@ The state-transfer results cover 64 paired families for each of two tasks, teste
 | Measured message budgets, fitted codec overhead and routing results | [Secondary retrieval comparisons](retrieval/secondary/README.md) |
 | Paired uncertainty, byte savings and the journal tables | [ArguAna comparison](retrieval/replay/README.md) and [supplement checks](evidence/README.md) |
 
-## Verification for this version
+## Original verification in November 2026
 
 On 23 November 2026, the fixed 64-byte comparison was run again from the original benchmark inputs and the pinned BGE checkpoint. The new runs covered 989 ArguAna queries, 103 BRIGHT Biology queries and 300 SciFact queries. Across the two channels, all 2,784 transmitted packets and all 2,784 top-ten rankings matched the archived outputs. The 343-candidate ArguAna development search was not repeated in this check.
 

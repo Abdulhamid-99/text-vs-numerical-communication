@@ -1,0 +1,21 @@
+{
+  "n": 64,
+  "canonical_text_success": 5,
+  "canonical_text_strict": 0,
+  "canonical_text_mean_bytes": 48.84375,
+  "canonical_text_admitted_low": 64,
+  "by_source_quality": {
+    "True": {
+      "n": 13,
+      "oracle_text": 1,
+      "generated_text": 1,
+      "generated_latent": 1
+    },
+    "False": {
+      "n": 51,
+      "oracle_text": 4,
+      "generated_text": 1,
+      "generated_latent": 1
+    }
+  }
+}

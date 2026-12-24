@@ -1,0 +1,19 @@
+{
+  "study": "Reviewer-requested second retrieval encoder, supplementary reanalysis of existing evaluation sets",
+  "checkpoint": "sentence-transformers/static-retrieval-mrl-en-v1",
+  "revision": "f60985c706f192d45d218078e49e5a8b6f15283a",
+  "weights_sha256": "164fc63ee9f9267be7378fcbd7df99d09788a2f45244c92aa99ae5a574925716",
+  "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+  "modules_sha256": "bbae5b9edb81bf37718a6b45d921a404d129ccafb5918d2dc13146ef0e8ede34",
+  "config_sha256": "5f6e0d37fdb5cc3d7812a204acd8fa26298ce75a4e5d99b903e8068d1a007653",
+  "primary_dimension": 256,
+  "size_matched_sensitivity_dimension": 384,
+  "dimension_rationale": "The model card demonstrates 256 as a trained Matryoshka dimension. The 384-coordinate prefix is an additional size-matched sensitivity and is intermediate between 256 and 512, not a training target listed on the card. The same coordinate prefix and normalization are applied to corpus and query representations for both channels.",
+  "encoding": "CPU float32 mean-pooling of the actual checkpoint's token embeddings, no prompt and no added special tokens, original vocabulary including its UNK. Limit every input to the first 510 content tokens to match the lexical capacity of the original 512-position BGE call with CLS and SEP. The encoder's packaged default is unrestricted, so the cap is part of this follow-up protocol.",
+  "wire": "64 complete bytes. Identical frozen extractive lead_keywords / tokens selection, IDF and BGE wire tokenizer for all three datasets. New text packets must be byte-for-byte identical to the originals. Numeric packets use the same SR v1 little-endian 8-byte header and little-endian packed signs of each full query embedding; 40 bytes at 256 or 56 bytes at 384. No fitted quantizer. No added fitting, validation-tuning or condition selection.",
+  "ranking": "Receiver scores decoded numerical signs by cosine against newly encoded documents. For decoded text, equal-weight reciprocal rank fusion with k=60 of BM25 and cosine, using the same secondary encoder, coordinate count, corpus and original tie-break identities. No cross-encoder score comparison, no labels transmitted.",
+  "data": {"arguana": [989, 7376, 122], "bright": [103, 57359, 100], "scifact": [300, 5183, 247]},
+  "design": "The 412 ArguAna development cases and all primary/transfer holdout cases keep their previous assignments. No model or dimensionality was chosen based on new outcomes. Existing BGE results on these same test sets were already known; these secondary tests use no newly sampled holdout.",
+  "inference": "Paired query mean of numerical NDCG@10 minus selected text NDCG@10. Dataset-specific descriptive paired component percentile bootstrap intervals (20000 replicates, seed 1357913); no cross-domain pooling or confirmatory multiple comparisons.",
+  "failures": "Every selected query must have both complete packets and finite, completed rankings against its positive labels; abort instead of treating a failed query as a zero. Record zero embeddings, unknown tokens and token clipping explicitly."
+}

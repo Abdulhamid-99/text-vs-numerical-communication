@@ -1,0 +1,6 @@
+{
+  "time_utc": "2026-11-30T11:46:21.757610+00:00",
+  "reason": "Requested diagnostic following observation that an exact source directory was copied on only 13 of the 64 original episodes. No end-task scores inspected before this addition. Held-out input and main run unchanged.",
+  "design": "64 original worlds. A serializes its canonical non-answer directory under UTF-8. B receives those bytes in the same trained actor, same prompt/block markers, greedy decoding, cap and scorer. Separate descriptive endpoint to distinguish sender corruption from downstream difficulty; report overall and exploratory generated-source-exact strata.",
+  "script_sha256": "af5a75acdb7359fb26803570705719dce0e1189437a33618a21a0ae15a7826f7"
+}

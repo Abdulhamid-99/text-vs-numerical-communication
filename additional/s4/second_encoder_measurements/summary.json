@@ -1,0 +1,125 @@
+{
+  "format_version": 2,
+  "protocol_sha256": "a62692742e4add7712260bbac7f4ca8d7f0eea67e552b5e5a49788c7215738fd",
+  "budget_bytes": 64,
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 1357913,
+    "unit": "component"
+  },
+  "matched_encoder_estimand": "Post hoc descriptive query-paired (static sign - static text) - (BGE sign - BGE text) at 384 dimensions and a 64-byte ceiling.",
+  "domains": {
+    "arguana": {
+      "queries": 989,
+      "components": 122,
+      "dimensions": {
+        "256": {
+          "mean_sign_ndcg10": 0.47498852943029074,
+          "mean_text_ndcg10": 0.5398554425508295,
+          "mean_sign_bytes": 40.0,
+          "mean_text_bytes": 63.365015166835185,
+          "mean_paired_difference": -0.06486691312053873,
+          "component_bootstrap_ci95": [
+            -0.0858513283062091,
+            -0.043855881100785664
+          ]
+        },
+        "384": {
+          "mean_sign_ndcg10": 0.5073552061466112,
+          "mean_text_ndcg10": 0.5469137314796111,
+          "mean_sign_bytes": 56.0,
+          "mean_text_bytes": 63.365015166835185,
+          "mean_paired_difference": -0.039558525332999826,
+          "component_bootstrap_ci95": [
+            -0.060822081657458386,
+            -0.018411485692333168
+          ]
+        }
+      },
+      "matched_encoder_difference_384": {
+        "static_sign_minus_text": -0.039558525332999826,
+        "bge_sign_minus_text": 0.023447808645447446,
+        "static_minus_bge_paired_contrast": -0.06300633397844728,
+        "component_bootstrap_ci95": [
+          -0.08972471901755115,
+          -0.036357504826693796
+        ]
+      }
+    },
+    "bright": {
+      "queries": 103,
+      "components": 100,
+      "dimensions": {
+        "256": {
+          "mean_sign_ndcg10": 0.061538290921852236,
+          "mean_text_ndcg10": 0.07933257309723453,
+          "mean_sign_bytes": 40.0,
+          "mean_text_bytes": 62.116504854368934,
+          "mean_paired_difference": -0.017794282175382304,
+          "component_bootstrap_ci95": [
+            -0.041155886257547195,
+            0.0037877848853454313
+          ]
+        },
+        "384": {
+          "mean_sign_ndcg10": 0.0726120931692587,
+          "mean_text_ndcg10": 0.0830278383784472,
+          "mean_sign_bytes": 56.0,
+          "mean_text_bytes": 62.116504854368934,
+          "mean_paired_difference": -0.010415745209188493,
+          "component_bootstrap_ci95": [
+            -0.0370400342957272,
+            0.014009810597995623
+          ]
+        }
+      },
+      "matched_encoder_difference_384": {
+        "static_sign_minus_text": -0.010415745209188493,
+        "bge_sign_minus_text": 0.011237281385507069,
+        "static_minus_bge_paired_contrast": -0.021653026594695562,
+        "component_bootstrap_ci95": [
+          -0.0521228457793165,
+          0.005276360124101342
+        ]
+      }
+    },
+    "scifact": {
+      "queries": 300,
+      "components": 247,
+      "dimensions": {
+        "256": {
+          "mean_sign_ndcg10": 0.5139577882965017,
+          "mean_text_ndcg10": 0.6425711910265908,
+          "mean_sign_bytes": 40.0,
+          "mean_text_bytes": 46.46666666666667,
+          "mean_paired_difference": -0.12861340273008903,
+          "component_bootstrap_ci95": [
+            -0.16301574007177924,
+            -0.0941276384462054
+          ]
+        },
+        "384": {
+          "mean_sign_ndcg10": 0.5457904585086883,
+          "mean_text_ndcg10": 0.648449535106785,
+          "mean_sign_bytes": 56.0,
+          "mean_text_bytes": 46.46666666666667,
+          "mean_paired_difference": -0.10265907659809677,
+          "component_bootstrap_ci95": [
+            -0.13671448729722468,
+            -0.06759136415937973
+          ]
+        }
+      },
+      "matched_encoder_difference_384": {
+        "static_sign_minus_text": -0.10265907659809677,
+        "bge_sign_minus_text": -0.05924181711415386,
+        "static_minus_bge_paired_contrast": -0.04341725948394293,
+        "component_bootstrap_ci95": [
+          -0.07874708886603936,
+          -0.007877685226850943
+        ]
+      }
+    }
+  },
+  "measurements_sha256": "34c21b782f205f82492f50bcb0b0333a51166936076aaf4225b12347e39eb345"
+}

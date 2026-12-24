@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-30T11:40:37.166342+00:00",
+  "family_selection": "All 64 held-out QA families, original is primary; same B view for alternate, empty control per family. No case selection, dev tuning, or holdout-driven decoding settings.",
+  "interlat": "Third-party stage-one actor and adapter at dwadca/interlat-model@2f7f964240c824df71ca1e05516964551103ae1a. Sender Qwen2.5-0.5B-Instruct native checkpoint. No distilled compact generator.",
+  "comparison": "Generated text and BF16 state payload from precisely the same sender trajectory, same actor and task prompt, text versus trained adapter input, same neutral <bop>/<eop> boundaries. Include final EOS-prediction hidden step when present. UTF-8 text and complete BF16 packet with 16-byte header. Frozen Qwen QA Low cap 108714 bits; High uncapped. Empty rollback scored; route compute separated from bandwidth. CPU float32 or CUDA BF16 plus BF16 serialized wire. Runtime failures abort and missing rows cannot score.",
+  "primary": "Raw paired difference in original-world QA success, exact two-sided McNemar on discordant pairs; high and low exploratory. Family-wise both-world success and strict success separately.",
+  "generation": "Greedy, 64 sender tokens and 32 receiver tokens, dynamic end per item. Predeclared for 0.5B sensitivity, distinguish from manuscript model sizes and decoding limits.",
+  "sha256": {
+    "run_qa.py": "ba81cd1ddf945a17b17d69c29123b7e03308f1867f8761d5e853d291a173d38f",
+    "candidate_export/model.safetensors": "33050929b72505fc30c22ba85540e4216774bc0d092a829a7062c0d473529841",
+    "candidate_export/hidden_mha_state.pt": "2326ddc96f1d987ac7cb739253abb367ab12e3c50e61854c0f70868e780d4a42",
+    "candidate_export/prepended_config.json": "2dcbbe409c0a8ef89de2543991d2855c6a89d10f5aa7ecd61cd4f70a7ac34f8f",
+    "sender_base/model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  }
+}

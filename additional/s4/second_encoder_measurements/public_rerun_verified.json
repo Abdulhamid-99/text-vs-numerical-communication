@@ -1,0 +1,182 @@
+{
+  "protocol_sha256": "a62692742e4add7712260bbac7f4ca8d7f0eea67e552b5e5a49788c7215738fd",
+  "digest_reference_sha256": "54cad73851967ef561d1ee01817691647a959c99ba09a62e2c62839725f819d7",
+  "public_runner_sha256": "64dc36002a6d35ffb6960503651a7a62b371c6748b810e4f286117af36d6024c",
+  "repository_reference": "67d48b831f5488c86ae36a8fc97a7939dbc5fe73",
+  "python": "3.13.5",
+  "versions": {
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cu128",
+    "transformers": "4.56.0",
+    "sentence-transformers": "5.1.0",
+    "pyarrow": "26.0.0",
+    "scikit-learn": "1.7.1"
+  },
+  "domains": {
+    "arguana": {
+      "queries": 989,
+      "documents": 7376,
+      "matching_packets": 2967,
+      "matching_top_tens": 3956,
+      "mismatches": [],
+      "digests": {
+        "query_order": "7840fcde0e1730c989cb8694392454c5539f51564817225febb5c4ea0c0fb441",
+        "text": "652eda99a076fc145b31e22ef330422ca2da36240993506b7f46003b06a01d35",
+        "sign256": "e1858b4a33736041fed2c917ad0dab8c8d8db80641b2a2ed8431d4804a86480f",
+        "top256_sign": "70af96c7e5578bb8671965eff0b3f9fae6c739a51d7edf97d7a6f2bc4eb8cc1b",
+        "top256_text": "bf41bec872fa1a885bd59dab91a8c845e734425e65f66c7c1fc460f96aa7775a",
+        "sign384": "368a22f028aed321815c3c01b6c743c5013041f098a75337a0e1ea2367f47356",
+        "top384_sign": "86db42244323540772dcde168b8a8dcbd261a0c28490807a8da031e78a79060f",
+        "top384_text": "2ea79c4920e10239ced2715aafc81f8a40f4e2c370e1fea79271988a5f10aff4"
+      },
+      "results": {
+        "256": {
+          "ndcg10_sign": 0.47498852943029074,
+          "ndcg10_text": 0.5398554425508295,
+          "mean_text_bytes": 63.365015166835185,
+          "mean_sign_bytes": 40.0,
+          "interval": {
+            "delta_query_mean": -0.06486691312053873,
+            "ci95_cluster_percentile": [
+              -0.0858513283062091,
+              -0.043855881100785664
+            ],
+            "clusters": 122,
+            "queries": 989,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        },
+        "384": {
+          "ndcg10_sign": 0.5073552061466112,
+          "ndcg10_text": 0.5469137314796111,
+          "mean_text_bytes": 63.365015166835185,
+          "mean_sign_bytes": 56.0,
+          "interval": {
+            "delta_query_mean": -0.039558525332999826,
+            "ci95_cluster_percentile": [
+              -0.060822081657458386,
+              -0.018411485692333168
+            ],
+            "clusters": 122,
+            "queries": 989,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        }
+      }
+    },
+    "bright": {
+      "queries": 103,
+      "documents": 57359,
+      "matching_packets": 309,
+      "matching_top_tens": 412,
+      "mismatches": [],
+      "digests": {
+        "query_order": "bac988983132bf352969dddc1e56f705226c3b59dd17fe83f873632818d27a94",
+        "text": "ddb4d0e565b783b50d8edca14a007c08dd666cd10a5d95c9064209caad4a28af",
+        "sign256": "1922361f06ff3b0a4cff1604dc9e1dc12648cf70bd20729c856ca9018427caf6",
+        "top256_sign": "66c7c0cfd33c964de04e1873c523e6db002567af105e32f6490e8e0d5ea10885",
+        "top256_text": "11337999cbd55a84b0ed7e38a317491df096e25d2dcea4d8c7b6dd36f80b0bb3",
+        "sign384": "20dc90accac79a0319fc852ec82c8c7b1cf3d0e68bcc9c59e1248cf25b63b751",
+        "top384_sign": "153c8aac41687df362987ff43941f3002908b5cba1d8097980142a3e8c6effc0",
+        "top384_text": "b2dbd65183b0c4bf9eabff9763ccfa58abf508425df3e53b441d10fba27de163"
+      },
+      "results": {
+        "256": {
+          "ndcg10_sign": 0.061538290921852236,
+          "ndcg10_text": 0.07933257309723453,
+          "mean_text_bytes": 62.116504854368934,
+          "mean_sign_bytes": 40.0,
+          "interval": {
+            "delta_query_mean": -0.017794282175382304,
+            "ci95_cluster_percentile": [
+              -0.041155886257547195,
+              0.0037877848853454313
+            ],
+            "clusters": 100,
+            "queries": 103,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        },
+        "384": {
+          "ndcg10_sign": 0.0726120931692587,
+          "ndcg10_text": 0.0830278383784472,
+          "mean_text_bytes": 62.116504854368934,
+          "mean_sign_bytes": 56.0,
+          "interval": {
+            "delta_query_mean": -0.010415745209188493,
+            "ci95_cluster_percentile": [
+              -0.0370400342957272,
+              0.014009810597995623
+            ],
+            "clusters": 100,
+            "queries": 103,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        }
+      }
+    },
+    "scifact": {
+      "queries": 300,
+      "documents": 5183,
+      "matching_packets": 900,
+      "matching_top_tens": 1200,
+      "mismatches": [],
+      "digests": {
+        "query_order": "ee000f17720cfdf60f04fa34cf37998521d99e0f0eefbb0b3ec23b54f073e384",
+        "text": "4b871d8049d3acea897b6998c1639c8c6d570ca62cac903cc64bec0aa9be7855",
+        "sign256": "502d79e1abd3b0bc3ca83d586c67abe997e7423f35ac2861079c400a1ae070af",
+        "top256_sign": "3967adea7acd59aa18c59c43db1368bac013c3ec5549fef0713c23a2242f177a",
+        "top256_text": "6e4c792f88901a63dec27df937ee1ccdc48c532d226710a862d07c764c76e861",
+        "sign384": "475d6607e49e969bb544f76bd9ef0fd71180693b56aa8ce9dad29de30332ed60",
+        "top384_sign": "65aecadc004eca524919fb5a73e9e6ead79911cbc14d6753cd7d749364e7077a",
+        "top384_text": "fe1bc7f8ab73cf7cade7318ae2a467fde24746b43b65b4ea7da135b00e6cf486"
+      },
+      "results": {
+        "256": {
+          "ndcg10_sign": 0.5139577882965017,
+          "ndcg10_text": 0.6425711910265908,
+          "mean_text_bytes": 46.46666666666667,
+          "mean_sign_bytes": 40.0,
+          "interval": {
+            "delta_query_mean": -0.12861340273008903,
+            "ci95_cluster_percentile": [
+              -0.16301574007177924,
+              -0.0941276384462054
+            ],
+            "clusters": 247,
+            "queries": 300,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        },
+        "384": {
+          "ndcg10_sign": 0.5457904585086883,
+          "ndcg10_text": 0.648449535106785,
+          "mean_text_bytes": 46.46666666666667,
+          "mean_sign_bytes": 56.0,
+          "interval": {
+            "delta_query_mean": -0.10265907659809677,
+            "ci95_cluster_percentile": [
+              -0.13671448729722468,
+              -0.06759136415937973
+            ],
+            "clusters": 247,
+            "queries": 300,
+            "bootstrap_replicates": 20000,
+            "seed": 1357913,
+            "inference": "descriptive transfer interval; assumes independent dependency components; no p-value or multiplicity claim"
+          }
+        }
+      }
+    }
+  }
+}

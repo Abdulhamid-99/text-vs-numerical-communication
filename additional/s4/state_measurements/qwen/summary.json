@@ -1,0 +1,58 @@
+[
+  {
+    "model": "qwen",
+    "task": "private_multidocument_qa_v1",
+    "fixed_precision": "int4",
+    "adaptive_ranks": {
+      "512": 64
+    },
+    "adaptive_mean_bits": 67332,
+    "text_mean_bits": 390.75,
+    "adaptive_success": 53,
+    "text_success": 55,
+    "adaptive_admitted": 64,
+    "changed_adaptive_calls": 0,
+    "int4": {
+      "high": 53,
+      "low": 53,
+      "admitted": 64,
+      "mean_offered_bits": 67332,
+      "mean_sent_low_bits": 67332
+    },
+    "int8": {
+      "high": 53,
+      "low": 14,
+      "admitted": 15,
+      "mean_offered_bits": 133124,
+      "mean_sent_low_bits": 24501
+    }
+  },
+  {
+    "model": "qwen",
+    "task": "private_planned_navigation_v1",
+    "fixed_precision": "int4",
+    "adaptive_ranks": {
+      "512": 64
+    },
+    "adaptive_mean_bits": 32557,
+    "text_mean_bits": 280,
+    "adaptive_success": 62,
+    "text_success": 61,
+    "adaptive_admitted": 64,
+    "changed_adaptive_calls": 0,
+    "int4": {
+      "high": 62,
+      "low": 62,
+      "admitted": 64,
+      "mean_offered_bits": 32557,
+      "mean_sent_low_bits": 32557
+    },
+    "int8": {
+      "high": 61,
+      "low": 6,
+      "admitted": 7,
+      "mean_offered_bits": 64109,
+      "mean_sent_low_bits": 5345
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "README.txt": "01a460136d858137570a6905c7e4d9248a9f47bff68bdf1094aff7b22a7864a2",
+  "execution_provenance.json": "dbe58af08162650b18f15e9216237087bf69963ef8f31dbaeb80558aef2432bf",
+  "llama/paired_contrasts.json": "e2b978c862e76ff302c639e8d16934e70891b53daef72119523815b845d7b343",
+  "llama/paired_families.csv": "49f05849549f38cb5a9c0260c55df92ff437f7b8bd3a68a467bf4c41ca391ea3",
+  "llama/summary.json": "35fd97e642e5802867208569776b747486803ef76e2d97e41e729c3296319b35",
+  "paired_analysis.py": "a205f5c2f0982d99722f5f80847c7a56113ba9d862e0dc168a81dee7f810dfe7",
+  "qwen/paired_contrasts.json": "d31397f7f3539a68d782db69f01813454c4527bbfc786fb96a3fcbfa1fcf30d9",
+  "qwen/paired_families.csv": "8875c2cfcd01b599407c883f018321f3a174176d37ea9b888c31c5f82bea1778",
+  "qwen/summary.json": "8aa0a9ccb2d355dfec07c414bfe84bf5d5379744586f7458bcfd24de7f2fd9a1",
+  "study_design.json": "7daa16ecd73b6377626c2b1b5b51da8cc80eb065a4964c8222aa0e72e1e72ea3",
+  "verify_state.py": "013f8a4371a07c5f4cb8957cb1f1645260a508f9371fbc15c203d866f3ca50bd"
+}

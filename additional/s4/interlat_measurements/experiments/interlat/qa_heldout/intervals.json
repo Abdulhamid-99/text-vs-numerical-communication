@@ -1,0 +1,58 @@
+{
+  "n": 64,
+  "method": "Per-rate exact binomial 95% intervals on independent original families. For the paired risk difference, jointly cover positive and negative discordance probabilities using separate 97.5% exact binomial intervals, then subtract their limits (conservative at least 95% coverage). Secondary descriptive intervals.",
+  "individual": {
+    "text_high_success": {
+      "successes": 2,
+      "interval_95": [
+        0.00380718138187236,
+        0.1083705222245171
+      ]
+    },
+    "latent_high_success": {
+      "successes": 2,
+      "interval_95": [
+        0.00380718138187236,
+        0.1083705222245171
+      ]
+    },
+    "text_low_success": {
+      "successes": 2,
+      "interval_95": [
+        0.00380718138187236,
+        0.1083705222245171
+      ]
+    },
+    "latent_low_success": {
+      "successes": 4,
+      "interval_95": [
+        0.017290027381055284,
+        0.1523634734226968
+      ]
+    },
+    "empty_success": {
+      "successes": 4,
+      "interval_95": [
+        0.017290027381055284,
+        0.1523634734226968
+      ]
+    },
+    "oracle_text_success": {
+      "successes": 5,
+      "interval_95": [
+        0.025853840167968156,
+        0.17297832900420768
+      ]
+    }
+  },
+  "paired_difference": {
+    "high": [
+      -0.09541543346037262,
+      0.09541543346037262
+    ],
+    "low": [
+      -0.10700268560169779,
+      0.1638186182227278
+    ]
+  }
+}

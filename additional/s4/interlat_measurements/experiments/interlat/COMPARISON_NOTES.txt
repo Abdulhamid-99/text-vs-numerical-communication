@@ -1,0 +1,133 @@
+Scope and reproduction of the Interlat comparison
+
+The study's frozen protocol and its 7B/8B experiments remain separate. This
+new QA experiment evaluates an adaptation of the first, uncompressed stage of
+Du et al.'s Interlat method on the 64 released held-out QA families. It uses
+their published attention and projection code with an independently hosted
+trained actor. The uploader's model registry does not identify the archive as
+an author release. We could not establish provenance as the checkpoint used
+in the ACL paper or establish its training data. A hosted training log records
+4,590 steps. Direct comparison against the official pretrained base found
+changed weights in the actor's first, middle and final transformer blocks
+(actor_weight_check.json). No compact latent generator or paper-matched 7B/8B trained actor
+was verified. No published ALFWorld/MATH score is used for comparison.
+
+Method and provenance
+
+* Du et al., ACL 2026, https://doi.org/10.18653/v1/2026.acl-long.1248
+* Source: https://github.com/XiaoDu-flying/Interlat/tree/a6e0dcab2adbf0fe59d50493b6316402d54e5a2d
+* Actor and adapter: https://huggingface.co/dwadca/interlat-model/tree/2f7f964240c824df71ca1e05516964551103ae1a
+* Sender: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775
+
+Only the frozen sender-view input file is opened by the sender stage. The
+receiver stage opens the fixed B views and serialized bytes. Its context and
+weights are identical between conditions for each family. Neither worker
+reads evaluator labels. The evaluator is a separate command that checks packet
+digests before applying the study's unchanged QA scorer to the recorded
+answers. An execution exception stops the stage. Missing predictions do not
+default to failure or zero. These local runs use role-specific input paths
+in code, not enforced operating-system isolation.
+
+One sender generates a directory message once per world, using the original
+generator instructions and its own private information. The text arm transmits
+the decoded UTF-8 message. The numerical arm takes the last-layer state at the
+last position of each generation step, including the state predicting EOS if
+EOS occurs. It sends a little-endian BF16 tensor with a fixed 16-byte header
+(magic, version, length, width). The public codec, fixed width of 896, actor
+weights, adapter and delimiters are shared setup. The decoder reads actual
+bytes, validates their length and reconstructs the tensor before applying the
+official learned attention, normalization and projection. This comparison uses
+fixed components of the authors' code and the paper's frozen private QA task.
+It does not recreate the full authors' evaluation harness or distillation.
+
+The Qwen-based trained actor consumes the same receiver-owned inputs for all
+conditions. The study's QA template and trained <bop>/<eop> delimiters are
+shared by text, numerical and empty-message controls. The text embedding
+requires no adapter. The last-state path uses the four strictly loaded adapter
+components (hidden_mha, pre_ln, post_ln, adaptive_proj). Actor and sender use
+greedy decoding with respective 32- and 64-token caps in this sensitivity
+analysis. The CPU run uses FP32 inference on BF16 weights and bfloat16 on the
+wire. The no-message answer is computed independently in each family. Low is
+the frozen Qwen QA budget of 108,714 bits applied as an exploratory boundary
+for this smaller model. An over-budget packet reuses that family's observed
+empty-message response. High has no cap. Source failures and sender truncation
+are reported separately from task accuracy. Original episodes are the primary
+denominator (one per family); both-world following requires two correct outputs
+under the two private directories with the same recipient view.
+
+Run with the independent revision folder layout. "code/state_transfer" at
+the revision root supplies the frozen study inputs, QA prompt and scorer.
+Python 3.13, PyTorch 2.10.0+cu128 in CPU mode, and Transformers 4.56.0 were
+used. Additional installed versions were NumPy 2.3.5, SciPy 1.18.1,
+PyYAML 6.0.2 and huggingface_hub 0.34.4. The independent packet and score
+replay uses the Python standard library only.
+
+    python restore_models.py
+    python run_qa.py sender --batch 4
+    python run_qa.py receiver --families 2 --batch 4
+    python run_qa.py receiver --batch 4
+    python run_qa.py analyze
+    python oracle_text_diagnostic.py prepare
+    python oracle_text_diagnostic.py infer
+    python oracle_text_diagnostic.py evaluate
+    python validate_comparison.py
+
+The two-family receiver smoke used the first two families under exactly the
+frozen settings before the full receiver command. Scored records are stored
+once. Resume uses only completed per-case JSON records. For a fresh rerun use
+a separate copy with a fresh qa_heldout directory. See qa_plan.json for the
+pre-run choices and artifact hashes. Source and downloaded weights may be
+restored by revision without distributing multi-GB dependencies.
+
+After checking source-copy reliability and before examining any receiver score,
+we declared an additional diagnostic in oracle_plan.json. The sender stage
+serializes the exact canonical private directory of each original family as
+UTF-8. The trained actor receives that payload in the same prompt and is scored
+with the same frozen evaluator. Its answers and the original generated-message
+comparison occupy separate result files. The exploratory source-exact stratum
+is a subset description, not evidence that encoder accuracy causes a channel
+effect. The directory is information that A is permitted to transmit and
+contains neither B's registry nor the final code.
+
+Other Table 1 methods
+
+* Machine Language Tokens. The study trains task-language representations and
+  a joint token/channel code for analog transmission. Dimensions on a noisy
+  air interface need a specified digital modulation/precision, framing and
+  shared training assumptions before a byte-budget comparison.
+  https://arxiv.org/abs/2507.21454
+
+* C2C. The released Qwen2.5-0.5B sharer and Qwen3-0.6B receiver have a trained
+  position-wise fuser. We loaded the official first-layer trained fuser in
+  strict mode and passed actual private-view caches through it. It executed
+  on matched-length slices. The complete unmatched 78- and 124-token views
+  failed its position reshape. This check has no task-quality endpoint and
+  supplies no relative performance estimate. A private-view extension would
+  require a justified alignment, a fusion placement and accounting for any
+  cross-site inputs. The original shared-prompt demo would disclose private
+  information if reused verbatim with both complete party views.
+  https://github.com/thu-nics/C2C/tree/5eac72b90faf7b3dc2638e874fe7cba1e74c8bcf
+  https://huggingface.co/nics-efc/C2C_Fuser/tree/f01fc3258b305e280e04c7238f4f2cf31b7dc70d
+  To replay only the component check after restoring its optional assets:
+    python restore_models.py --c2c-check
+    python c2c_component_check.py
+
+* XKV. Its learned translator accepts both caches and handles different
+  context lengths. A separate XKV panel evaluates a third-party adapter on
+  its own stated model pair and documents the model pins and charged
+  transmissions. The C2C alignment check in this folder concerns C2C only.
+  https://arxiv.org/abs/2608.20617
+
+* Online KVCOMM. Its official release reuses the caches of overlapping text
+  across different prefixes. The published improvement concerns prefilling
+  and time to first token. A use case with shared cached spans, warm anchors,
+  and accounting for any actual private payload before cache reuse would be
+  needed to evaluate this different serving optimization.
+  https://doi.org/10.52202/085713-0605
+
+* Q-KVComm. A matched experiment would serialize selected quantized keys,
+  values, framing and the accompanying extracted facts together, preserve
+  the sender/receiver information boundary and use the same scored tasks.
+  Its compression factor uses dense KV as denominator. Only its published
+  design was evaluated for comparability in this revision.
+  https://doi.org/10.1109/ICMSCI67830.2026.11469367

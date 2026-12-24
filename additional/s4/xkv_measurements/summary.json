@@ -1,0 +1,33 @@
+{
+  "numerical": {
+    "original": 5,
+    "alternate": 7,
+    "joint": 0
+  },
+  "text": {
+    "original": 6,
+    "alternate": 9,
+    "joint": 4
+  },
+  "no_message": {
+    "original": 0,
+    "alternate": 0,
+    "joint": 0
+  },
+  "original_discordant": {
+    "text_0_xkv_0": 55,
+    "text_1_xkv_0": 4,
+    "text_0_xkv_1": 3,
+    "text_1_xkv_1": 2
+  },
+  "oracle_original": 5,
+  "numerical_mean_original_bytes": 688288,
+  "numerical_max_original_bytes": 688288,
+  "numerical_admitted_in_reference_low": 0,
+  "text_mean_original_bytes": 30.6875,
+  "text_max_original_bytes": 77,
+  "text_admitted_in_reference_low": 64,
+  "n": 64,
+  "binding": "be2ef305090bd543620d32854a7b0780ead0978404ec089759f1d9df5d51b83a",
+  "intact_cache_identities": 128
+}

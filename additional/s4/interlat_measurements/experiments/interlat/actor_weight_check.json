@@ -1,0 +1,26 @@
+{
+  "model.layers.0.self_attn.q_proj.weight": {
+    "same_shape": true,
+    "unequal": 250676,
+    "count": 802816,
+    "mean_absolute_change": 0.0001841613557189703
+  },
+  "model.layers.12.mlp.down_proj.weight": {
+    "same_shape": true,
+    "unequal": 2729321,
+    "count": 4358144,
+    "mean_absolute_change": 0.0005276349256746471
+  },
+  "model.layers.23.self_attn.o_proj.weight": {
+    "same_shape": true,
+    "unequal": 506184,
+    "count": 802816,
+    "mean_absolute_change": 0.0005122791626490653
+  },
+  "model.norm.weight": {
+    "same_shape": true,
+    "unequal": 1,
+    "count": 896,
+    "mean_absolute_change": 6.811959707420101e-08
+  }
+}

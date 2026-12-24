@@ -1,11 +1,26 @@
 # Text and Numerical Representations Under Shared Communication Budgets
 
-**Abdulhamid Bakr Haras, Abdullah Alshanqiti, El-Tayeb k. Karrar and Emad Nabil**  
+**Abdulhamid B. Haras, Abdullah Alshanqiti, El-Tayeb K. Karrar and Emad Nabil**
+
 Department of Computer Science, Islamic University of Madinah, Saudi Arabia
 
 This repository accompanies our study of what two agents can communicate under a shared message budget. In the first experiment, a sender observes private information and sends generated text or a packet of model states to a second language model. In the second, a remote receiver uses a text message or a quantized query vector to rank documents. These tasks have different receivers and are evaluated separately.
 
 The [development history](history/README.md) traces the May 2026 pilot, the original experiments and the two releases.
+
+## How to cite the software
+
+Haras, A. B., Alshanqiti, A., Karrar, E.-T. K., & Nabil, E. (2026). *Text and Numerical Representations Under Shared Communication Budgets* (v2) [Computer software]. GitHub. https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/v2
+
+Use [CITATION.cff](CITATION.cff) for the author names and identifiers. The citation points to [the code released on 24 December 2026](https://github.com/Abdulhamid-99/text-vs-numerical-communication/tree/90314536a36e57ad5a92c577d0ef0bf95de18594). If you run a different version, cite the tag or commit you used.
+
+## Code and data permissions
+
+You can run and privately adapt the original code for noncommercial research under the [Research Software License](LICENSE). This includes reproducing the results and running new experiments. Editors and reviewers may also use the code to assess the study. Keep the notices, cite the version you used and describe changes that affect your published results.
+
+Commercial use and redistribution of the original or modified code require [prior written permission](https://github.com/Abdulhamid-99/text-vs-numerical-communication/issues) unless you already have that right. The code license preserves GitHub fork rights and leaves the publication terms of the article and journal supplements unchanged.
+
+The [retrieval measurements](retrieval/secondary/README.md) derived from BEIR ArguAna and SciFact retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those derived from BRIGHT retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [data sources](#experiment-inputs), [model notices](state_transfer/model_notices/) and [additional experiment instructions](additional/RERUN.md) for third-party materials.
 
 ## Additional experiments in [v2](https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/v2)
 

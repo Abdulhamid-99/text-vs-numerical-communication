@@ -1,0 +1,50 @@
+Research Software License
+Text and Numerical Representations Under Shared Communication Budgets
+24 December 2026
+
+Scope
+
+This license covers the original source code and scripts written for this
+study, including the corresponding code in release v2. Each rights holder
+grants the nonexclusive permissions below only for the rights they control.
+All other rights are reserved.
+
+Permitted use
+
+You may download, copy, run and privately modify the covered code without
+charge for noncommercial research, including reproducing, checking and
+extending the experiments. Editors and reviewers may also use the code
+to evaluate the study, regardless of their affiliation.
+
+Keep this license and existing attribution notices with your copies.
+If you publish work that uses the covered code, cite the authors, software
+title, version and source URL. See CITATION.cff for the v2 citation.
+Identify the version you used and describe changes to the code that
+affect the results you report.
+
+Other uses
+
+Unless you have a separate right to do so, obtain prior written permission
+from the relevant rights holders before using the code commercially,
+redistributing the original or modified code, or using it for another
+purpose outside the grant above. Commercial use includes incorporating
+the code into a product or service offered for sale. You can contact the
+corresponding author through the repository issue tracker at
+https://github.com/Abdulhamid-99/text-vs-numerical-communication/issues
+
+Other rights
+
+This license does not restrict reporting results, discussing the methods
+or implementing them independently. It does not limit statutory rights,
+permissions under GitHub's terms, including public forks, or rights
+granted under a separate license.
+
+This license does not govern the article, its publication or the terms
+of any journal-distributed supplementary materials. If the same code is
+available under a separate license, you may rely on that license.
+Datasets, measurement records, third-party code, models and other
+third-party materials retain their own terms. See README.md for the
+relevant notices and sources.
+
+The code is provided as is, without warranty to the extent permitted
+by applicable law.

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite this software release if you use the code in your research."
+type: software
+title: "Text and Numerical Representations Under Shared Communication Budgets"
+authors:
+  - family-names: Haras
+    given-names: Abdulhamid B.
+    affiliation: Islamic University of Madinah
+    orcid: "https://orcid.org/0009-0008-1130-1235"
+  - family-names: Alshanqiti
+    given-names: Abdullah
+    affiliation: Islamic University of Madinah
+    orcid: "https://orcid.org/0000-0002-6080-5236"
+  - family-names: Karrar
+    given-names: El-Tayeb K.
+    affiliation: Islamic University of Madinah
+  - family-names: Nabil
+    given-names: Emad
+    affiliation: Islamic University of Madinah
+    orcid: "https://orcid.org/0000-0003-3729-5079"
+version: "v2"
+date-released: "2026-12-24"
+commit: "90314536a36e57ad5a92c577d0ef0bf95de18594"
+repository-code: "https://github.com/Abdulhamid-99/text-vs-numerical-communication"
+url: "https://github.com/Abdulhamid-99/text-vs-numerical-communication/releases/tag/v2"
+license-url: "https://github.com/Abdulhamid-99/text-vs-numerical-communication/blob/main/LICENSE"
+abstract: >-
+  The software compares generated text and numerical messages under shared
+  payload budgets in two settings. A language model answers questions or
+  follows a route using a message from another model. A retrieval system
+  ranks documents using a text query or a quantized query vector. The
+  release includes the original experiments, additional comparisons,
+  sensitivity analyses and scripts for checking the reported results.
+keywords:
+  - multi-agent communication
+  - language models
+  - principal component analysis
+  - information retrieval
+  - quantization
